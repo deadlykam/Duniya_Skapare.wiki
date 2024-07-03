@@ -2,7 +2,7 @@
 
 **Inherited By:** [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen)
 
-Base class for all the stage generators.
+Base class for all the stage generator objects.
 
 # Description
 
