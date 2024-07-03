@@ -11,11 +11,11 @@ DS_BaseGen is the parent for all the stage generator scripts in the tool/plugin 
 # Properties
 | Type | Name | Default Value |
 | --- | --- | --- |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | _is_start_setup | true |
-| [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | _grid |  |
-| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | _start_tiles|  |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | _counter_warning | -1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | _counter | -1 |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_start_setup](#bool-_is_start_setup--true) | true |
+| [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | [_grid](#ds_basegrid-_grid) |  |
+| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | [_start_tiles](#ds_tileinfo-_start_tiles)|  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_counter_warning](#int-_counter_warning---1) | -1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_counter](#int-_counter---1) | -1 |
 
 # Methods
 | Return Type | Name |
@@ -44,3 +44,19 @@ DS_BaseGen is the parent for all the stage generator scripts in the tool/plugin 
 | untyped | get_tile_names() |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | get_percentage_loaded_normal() |
 | void | print_debug_info() |
+
+# Property Descriptions
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_start_setup = true
+A flag for enabling/disabling setup call for the generator. If true then the generator will start the setup process at start up. If false then the generator will NOT start the setup process at start up and will require to call the setup() method manually.
+***
+### [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) _grid
+***
+### [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) _start_tiles
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _counter_warning = -1
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _counter = -1
+***
+
+# Method Descriptions
+# TODO: Give the method descriptions stubs!
