@@ -20,30 +20,30 @@ DS_BaseGen is the parent for all the stage generator scripts in the tool/plugin 
 # Methods
 | Return Type | Name |
 | --- | --- |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_gen()](#ds_basegrid-_grid) |
-| [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | get_grid() |
-| void | set_grid() |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_tile_index( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile) |
-| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | get_start_tiles() |
-| void | add_start_tile([DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo)) |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | is_tile_height_z( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) height) |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | is_tile_height( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_start_index() |
-| [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_tile_free_edges( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
-| void | expand_grid( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) dir ) |
-| void | add_tile( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
-| void | add_tile_index( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) int ) |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | is_start_setup() |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | is_gen_success() |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_process_loop() |
-| void | setup() |
-| void | reset() |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | get_run_time() |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | is_gen_process() |
-| untyped | get_data() |
-| untyped | get_tile_names() |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | get_percentage_loaded_normal() |
-| void | print_debug_info() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_gen](#ds_basegrid-_grid)() |
+| [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | [get_grid](#ds_basegrid-get_grid-)() |
+| void | [set_grid](#void-set_grid-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_index](#int-get_tile_index-ds_tile-tile)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile) |
+| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | [get_start_tiles](#ds_tileinfo-get_start_tiles-)() |
+| void | [add_start_tile](#void-add_start_tile-ds_tileinfo-tile)([DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo)) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_tile_height_z](#bool-is_tile_height_z-int-height)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) height) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_tile_height](#bool-is_tile_height-ds_tile-tile)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_start_index](#int-get_start_index--virtual)() |
+| [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_free_edges](#int-get_tile_free_edges--virtual)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| void | [expand_grid](#void-expand_grid-int-dir-virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) dir ) |
+| void | [add_tile](#void-add_tile-ds_tile-tile-virtual)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| void | [add_tile_index](#void-add_tile_index-int-tile)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) int ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_start_setup](#bool-is_start_setup--const)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_gen_success](#bool-is_gen_success--virtual)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_process_loop](#int-get_process_loop--virtual)() |
+| void | [setup](#void-setup--virtual)() |
+| void | [reset](#void-reset-virtual)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_run_time](#float-get_run_time--virtual)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_gen_process](#bool-is_gen_process--virtual)() |
+| untyped | [get_data](#untyped-get_data--virtual)() |
+| untyped | [get_tile_names](#untyped-get_tile_names--virtual)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_percentage_loaded_normal](#float-get_percentage_loaded_normal--virtual)() |
+| void | [print_debug_info](#void-print_debug_info--virtual)() |
 
 # Property Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_start_setup = true
