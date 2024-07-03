@@ -20,7 +20,7 @@ DS_BaseGen is the parent for all the stage generator scripts in the tool/plugin 
 # Methods
 | Return Type | Name |
 | --- | --- |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | _is_gen() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_gen()](#ds_basegrid-_grid) |
 | [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | get_grid() |
 | void | set_grid() |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_tile_index( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile) |
@@ -59,4 +59,76 @@ A flag for enabling/disabling setup call for the generator. If true then the gen
 ***
 
 # Method Descriptions
-# TODO: Give the method descriptions stubs!
+
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_gen ()
+Give description
+***
+### [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) get_grid ()
+Give description
+***
+### void set_grid ()
+Give description
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_index ([DS_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
+Give description
+***
+### [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) get_start_tiles ()
+Give description
+***
+### void add_start_tile ([DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) tile)
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_tile_height_z ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) height)
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_tile_height ([DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
+Give description
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_start_index () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_free_edges () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void expand_grid ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) dir) [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void add_tile ([DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile) [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void add_tile_index ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile)
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_start_setup () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_gen_success () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_process_loop () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void setup () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void reset() [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_run_time () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_gen_process () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### Untyped get_data () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### Untyped get_tile_names () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_percentage_loaded_normal () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
+### void print_debug_info () [virtual](## "This method should typically be overridden by the user to have any effect.")
+Give description
+***
