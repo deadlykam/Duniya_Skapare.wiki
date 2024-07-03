@@ -69,7 +69,7 @@ Give description
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _debug_nuke_counter = 0
 Give description
 ***
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool)
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_processing = false
 Give description
 ***
 
