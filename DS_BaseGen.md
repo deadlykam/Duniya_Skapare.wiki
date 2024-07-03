@@ -47,54 +47,72 @@ DS_BaseGen is the parent for all the stage generator scripts in the tool/plugin 
 
 # Property Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_start_setup = true
-A flag for enabling/disabling setup call for the generator. If true then the generator will start the setup process at start up. If false then the generator will NOT start the setup process at start up and will require to call the setup() method manually.
+A flag for enabling/disabling setup call for the generator. If true then the generator will start the setup process at start up. If false then the generator will NOT start the setup process at start up and will require to call the [setup()](#void-setup--virtual) method manually.
 ***
 ### [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) _grid
+A grid needed for generating the stage. The grid MUST BE a child node of the DS_BaseGen node.
 ***
 ### [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) _start_tiles
+A set of tiles in the grid that will be pre-defined before any algorithm can process the tiles.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _counter_warning = -1
+A counter needed for finding any errors and throwing a warning. INTERNAL USAGE ONLY!
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _counter = -1
+A counter needed for INTERNAL LOOPS ONLY!
 ***
 
 # Method Descriptions
 
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_gen ()
-Give description
+This method is ONLY used for duck typing check and is ONLY used for checking if the script is a generator script.
+
+**NOTE:** This method MUST NOT be overridden.
 ***
 ### [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) get_grid ()
-Give description
+This method returns the grid being used by the script. If no grid has been set then null is returned.
 ***
 ### void set_grid ()
-Give description
+This method loops through all the children [Nodes](https://docs.godotengine.org/en/stable/classes/class_node.html) to find the grid.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_index ([DS_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
-Give description
+This method gets the index of the given tile. It finds the index of the given tile by looping through all the tiles in the [_grid](#ds_basegrid-_grid).
 ***
 ### [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) get_start_tiles ()
-Give description
+This method returns an array of all the tiles that have been pre-defined which is the [_start_tiles](#ds_tileinfo-_start_tiles) property.
 ***
 ### void add_start_tile ([DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) tile)
-Give description
+This method adds a pre-defined tile to the [_start_tiles](#ds_tileinfo-_start_tiles) array.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_tile_height_z ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) height)
-Give description
+This method checks if the given height value is within the height range or NOT.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_tile_height ([DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
-Give description
+This method checks if the given tile's height is within the height range or NOT.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_start_index () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method returns the index of the first tile. The first tile is usually the tile that will be processed first by the algorithm.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_free_edges () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets all the free edges of the given tile. This means that the neighbour of the given tile's edge has NOT been processed yet.
 ***
 ### void expand_grid ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) dir) [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method expands the grid in the given direction. This basically turns the stage into a never ending stage or continuous stage. The range of the direction is from 0 to 5.
+UP = 0
+NORTH = 1
+EAST = 2
+BOTTOM = 3
+SOUTH = 4
+WEST = 5
+
+Giving any of the direction numbers will expand the grid.
+
+**NOTE:** UP and BOTTOM may give weird results as they are still work in progress and requires further testing.
 ***
 ### void add_tile ([DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile) [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method adds new tile/s to the given tile edges' The given tile MUST have at least one free spot to add the new tile otherwise it will NOT. This method also turns the stage into a never ending stage or a continuous stage.
+
+**NOTE:** A free spot in the edge can be neighbour NOT set yet or a null neighbour.
 ***
 ### void add_tile_index ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile)
 Give description
