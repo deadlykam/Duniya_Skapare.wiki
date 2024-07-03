@@ -1,4 +1,4 @@
-**Inherits:** Node
+**Inherits:** [Node](https://docs.godotengine.org/en/stable/classes/class_node.html)
 
 **Inherited By:** ds_wfc_gen
 
