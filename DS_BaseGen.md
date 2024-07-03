@@ -112,41 +112,49 @@ Giving any of the direction numbers will expand the grid.
 ### void add_tile ([DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile) [virtual](## "This method should typically be overridden by the user to have any effect.")
 This method adds new tile/s to the given tile edges' The given tile MUST have at least one free spot to add the new tile otherwise it will NOT. This method also turns the stage into a never ending stage or a continuous stage.
 
-**NOTE:** A free spot in the edge can be neighbour NOT set yet or a null neighbour.
+**NOTE:** A free spot in the edge can be a neighbour NOT set yet or a null neighbour.
 ***
 ### void add_tile_index ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile)
-Give description
+This method adds new tile/s to the given indexth tile edges'. The given tile MUST have at least one free spot to add the new tile otherwise it will NOT. This method also turns the stage into a never ending stage or a continuous stage.
+
+**NOTE:** A free spot in the edge can be a neighbour NOT set yet or a null neighbour.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_start_setup () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
-Give description
+This method checks if the start setup has been enabled or disabled which is the flag [_is_start_setup](#bool-_is_start_setup--true).
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_gen_success () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method checks if the generator was successful in generating a grid stage or NOT. True means was successful, false otherwise.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_process_loop () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets the number of process loop value. The process loop is the number of loops required by the algorithm to complete generating the stage.
 ***
 ### void setup () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method sets up the generator and MUST be overridden. Basically this method starts the algorithm process.
 ***
 ### void reset() [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method resets the generator to it's default state.
+
+**NOTE:** All the data in the grid will be resetted which means that any process done by the method [setup()](#void-setup--virtual) will be resetted.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_run_time () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets the complete process time from start to finish of the generator.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_gen_process () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method checks if the generator is processing or NOT. True means processing, false otherwise.
 ***
 ### Untyped get_data () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets the data file being used by the algorithm
+
+**NOTE:** The reason for this method being untyped is because different scripts may use different data file.
 ***
 ### Untyped get_tile_names () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets the name of the tiles.
+
+**NOTE:** The reason for this method being untyped is because different scripts may use different data file that contains the tile names.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_percentage_loaded_normal () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method gets the stage loaded normal value which is the percentage loaded value. Range is from 0.0 to 1.0.
 ***
 ### void print_debug_info () [virtual](## "This method should typically be overridden by the user to have any effect.")
-Give description
+This method prints the debug for the generator.
 ***
