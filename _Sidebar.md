@@ -1,0 +1,2 @@
+CLASS REFERENCE
+- DS_BaseGen
