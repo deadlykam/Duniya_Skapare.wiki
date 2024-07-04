@@ -8,19 +8,26 @@ _ds_wfc_gen_thread_ is the threaded class version of the script [ds_wfc_gen](htt
 # Properties
 | Type | Name | Default Value |
 |:--:|:--:|:--:|
+| [Thread](https://docs.godotengine.org/en/stable/classes/class_thread.html) | _thread |  |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_stop_thread](#bool-_is_stop_thread--false)| false |
 
 # Methods
 | Return Type | Name |
 |:--:|:--:|
+| void | [_thread_start]()() |
+| void | [_thread_stop]()() |
 
 # Property Descriptions
 ### [Thread](https://docs.godotengine.org/en/stable/classes/class_thread.html) _thread
 The thread that will run the Wave Function Collapse.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_stop_thread = false
-Flag to check the status of the [_thread](). `True` means the thread has stopped, `false` otherwise.
+Flag to check the status of the [_thread](#thread-_thread). `True` means the thread has stopped, `false` otherwise.
 ***
 # Method Descriptions
 ### void _thread_start ()
-Give description
+This method starts the [_thread](#thread-_thread) and the Wave Function Collapse process.
+***
+### void _thread_stop ()
+This method stops the [_thread](#thread-_thread) and the Wave Function Collapse process.
 ***
