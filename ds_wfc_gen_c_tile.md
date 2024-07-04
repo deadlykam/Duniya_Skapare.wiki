@@ -10,10 +10,16 @@ _ds_wfc_gen_c_tile_ is a continuous Wave Function Collapse that creates a new ti
 # Properties
 | Type | Name | Default Value |
 |:--:|:--:|:--:|
+| [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_temp_grid](#ds_tile-_temp_grid) |  |
+| [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_free_edges](#int-_free_edges) |  |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tile_new1](#ds_tile-_tile_new1) |  |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tile_new2](#ds_tile-_tile_new2) |  |
 
 # Methods
 | Return Type | Name |
 |:--:|:--:|
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_create_tile](#ds_tile-_create_tile--ds_tile-tile-int-edge-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_get_temp_tile]()( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
 
 # Property Descriptions
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _temp_grid
