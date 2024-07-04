@@ -191,7 +191,9 @@ This method reprocesses an error tile. Basically if any tiles are found to break
 This method adds all the failed tiles back to the array [_tiles_open](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_open) to be processed again. It finds a failed tile by going through all the tiles in the grid and checking if the tile has a type value of -1. Tile type value of -1 means either that tile has failed or has NOT been processed.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules_temp_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type )
-Give description
+This method gets the available rules for a tile but also sets one edge of the tile with a temp value. The reason for setting one edge value is because for the possiblity that that edge may have that type in future. This will help in reducing errors while making the stage.
+
+The `tile` parameter's rules are found for all the edges. That is all the rules from all the edges.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
 Give description
