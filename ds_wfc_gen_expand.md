@@ -19,19 +19,19 @@ _ds_wfc_gen_expand_ is a continuous Wave Function Collapse that expands the grid
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _x_min = -1
-The minimum x coordinate value from which new grid and tiles will be generated.
+The minimum x coordinate value from which the grid will be expanded.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _x_max = -1
-The maximum x coordinate value from which new grid and tiles will be generated.
+The maximum x coordinate value from which the grid will be expanded.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _y_min = -1
-The minimum y coordinate value from which new grid and tiles will be generated.
+The minimum y coordinate value from which the grid will be expanded.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _y_max = -1
-The maximum y coordinate value from which new grid and tiles will be generated.
+The maximum y coordinate value from which the grid will be expanded.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _z_min = -1
-The minimum z coordinate value from which new grid and tiles will be generated.
+The minimum z coordinate value from which the grid will be expanded.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_add_first_tile = false
 This flag checks if the first newly created tile has been added for processing.
