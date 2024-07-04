@@ -10,6 +10,12 @@ _ds_wfc_base_continuous_ is the parent/base class for all the stage generator sc
 # Properties
 | Type | Name | Default Value |
 |:--:|:--:|:--:|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_min](#int-_x_min---1) | -1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_max](#int-_x_max---1) | -1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y_min](#int-_y_min---1) | -1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y_max](#int-_y_max---1) | -1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_z_min](#int-_z_min---1) | -1 |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_add_first_tile](#bool-_is_add_first_tile--false) | false |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _x_min = -1
