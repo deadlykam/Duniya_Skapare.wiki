@@ -14,8 +14,8 @@ _ds_wfc_gen_thread_ is the threaded class version of the script [ds_wfc_gen](htt
 # Methods
 | Return Type | Name |
 |:--:|:--:|
-| void | [_thread_start]()() |
-| void | [_thread_stop]()() |
+| void | [_thread_start](#void-_thread_start-)() |
+| void | [_thread_stop](#void-_thread_stop-)() |
 
 # Property Descriptions
 ### [Thread](https://docs.godotengine.org/en/stable/classes/class_thread.html) _thread
