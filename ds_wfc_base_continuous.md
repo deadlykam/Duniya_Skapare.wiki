@@ -20,7 +20,7 @@ _ds_wfc_base_continuous_ is the parent/base class for all the stage generator sc
 | void | [add_tile_to_connect](#void-add_tile_to_connect--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
 | void | [process_connect_tiles](#void-process_connect_tiles-)() |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_edge_x](#int-get_edge_x--ds_tile-tile-int-edge-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | get_edge_y(#int-get_edge_y--ds_tile-tile-int-edge-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_edge_y](#int-get_edge_y--ds_tile-tile-int-edge-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_edge_z](#int-get_edge_z--ds_tile-tile-int-edge-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge ) |
 
 # Property Descriptions
