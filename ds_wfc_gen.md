@@ -58,64 +58,84 @@ _ds_wfc_gen_ is the parent/base class for all the stage generator scripts that u
 
 # Property Descriptions
 ### DS_WFC_Data _data
-Give description
+The data file containing the Wave Function Collapse rules. Also this data is used for generating the stages.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_lock_tiles = true
-Give description
+This flag determines if to lock the tiles once the WFC generator is done processing. True means the tiles will be locked once processing is done, false otherwise. Locking the tiles are mostly needed for expand and continuous WFC generators because that will make sure that once a new process has been started then the already processed tiles will NOT be processed again.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _nuke_range = 3
-Give description
+The range of the nuke process. Minimum value is 1.
+
+**Note:** See the [_nuke](#void-_nuke--ds_tile-tile-int-cur-int-counter-int-ignore_edge) method for further details.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _nuke_limit = -1
-Give description
+The number of nukes available for the current WFC generator. Once the limit threshold has been crossed the generator will stop processing and thus the generator will fail to create a stage. This is needed to make sure during the debug/testing phase that the generator does NOT run in an endless loop. This also acts as a fail safe for the generator. Once a good rule set is found then the _\_nuke_limit_ can be disabled which is optional. 
+
+When _\_nuke_limit_ is -1 it means _\_nuke_limit_ has been disabled. _\_nuke_limit_ above 1 means the number of nukes available.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _loop_limit = -1
-Give description
+The number of loops available for the current WFC generator. Once the limit threshold has been crossed the generator will stop processing and this the generator will fail to create a stage. This is needed to make sure during the debug/testing phase that the generator does NOT run in an endless loop. This also acts as a fail safe for the generator. Once a good rule set is found then the _\_loop_limit_ can be disabled which is optional.
+
+A single loop is completed when the continuous _while_ loop in the method [process_main](#void-process_main--bool-is_search-) has been completed once.
+
+When _\_loop_limit_ is -1 it means _\_loop_limit_ has been disabled. _\_loop_limit_ above 1 means the number of nukes available.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug = false
-Give description
+This method enables/disables the debug print once the generator is done processing.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug_tile_index = false
-Give description
+If this flag is enabled then the tile index in the grid will be printed once the generator is done processing.
+
+**Note:** [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) MUST be enabled as well for this to be printed.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug_tile_type = false
-Give description
+If this flag is enabled then the tile types in the grid will be printed once the generator is done processing.
+
+**Note:** [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) MUST be enabled as well for this to be printed.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug_tile_rot = false
-Give description
+If this flag is enabled then the tile rotations in the grid will be printed once the generator is done processing.
+
+**Note:** [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) MUST be enabled as well for this to be printed.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug_tile_coord = false
-Give description
+If this flag is enabled then the tile coordinates in the grid will be printed once the generator is done processing.
+
+**Note:** [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) MUST be enabled as well for this to be printed.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_debug_self_print = false
-Give description
+If this flag is enabled then the scripts [_to_string](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-to-string)() method will be called once the generator is done processing.
+
+**Note:** [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) MUST be enabled as well for this to be printed.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _index_start_tile = 0
-Give description
+The first tile in the grid that will be processed by the WFC generator, _ds_wfc_gen_.
+
+**Note:** If at least one tile is added to [_start_tiles](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-to-string) then the 0th index from the array will be the first tile to be processed. Otherwise a random tile will be selected by _ds_wfc_gen_ from the grid to be the first tile to be processed.
 ***
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_open
-Give description
+An array of tiles that are yet to be processed by _ds_wfc_gen_.
 ***
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_closed
-Give description
+An array of tiles that has already been processed by _ds_wfc_gen_.
 ***
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_search_open
-Give description
+An array of tiles that are yet to be searched by _ds_wfc_gen_.
 ***
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_search_closed
-Give description
+An array of tiles that have already been searched by _ds_wfc_gen_.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) _debug_time = 1.0
-Give description
+For storing the generator starting time that will later be needed to calculate the total processing time, see [_debug_total_time](#float-_debug_total_time--00) for more details.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) _debug_total_time = 0.0
-Give description
+The total processing time for the generator.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _debug_nuke_counter = 0
-Give description
+Keeping track of the total number of nukes that has been fired by the _ds_wfc_gen_. This will later be needed to show in the debug print if [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) has been enabled.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_processing = false
-Give description
+This flag represents the processing status of the generator, _ds_wfc_gen_. True means the generator is still processing, false otherwise.
 ***
 
 # Method Descriptions
