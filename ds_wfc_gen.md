@@ -125,6 +125,9 @@ An array of tiles that are yet to be searched by _ds_wfc_gen_.
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_search_closed
 An array of tiles that have already been searched by _ds_wfc_gen_.
 ***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _c_loop = 0
+The current number of loops the generator has gone through. This will later be needed to show in the debug print if [_is_debug](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false) has been enabled.
+***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) _debug_time = 1.0
 For storing the generator starting time that will later be needed to calculate the total processing time, see [_debug_total_time](#float-_debug_total_time--00) for more details.
 ***
@@ -140,25 +143,35 @@ This flag represents the processing status of the generator, _ds_wfc_gen_. True 
 
 # Method Descriptions
 ### void add_tile_to_process ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
-Give description
+This method adds the given tile to the array [_tiles_open](#ds_tile-_tiles_open) to be processed by the generator, _ds_wfc_gen_.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_opposite_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) size )
-Give description
+This method gets the opposite index of the given edge index.
+
+If index 0, UP, is given then the returned opposite index will be 3, BOTTOM.
+If index 1, NORTH, is given then the returned opposite index will be 4, SOUTH.
+If index 2, EAST, is given then the returned opposite index will be 5, WEST.
+If index 3, BOTTOM, is given then the returned opposite index will be 0, UP.
+If index 4, SOUTH, is given then the returned opposite index will be 1, NORTH.
+If index 5, WEST, is given then the returned opposite index will be 2, EAST.
 ***
 ### void process_main ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_search )
-Give description
+This is the main process of the generator, _ds_wfc_gen_, which does all the processing for the Wave Function Collapse. This method is called from the [setup](#void-setup--virtual)().
+
+**Note:** To start the processing please call the method [setup](#void-setup--virtual)() as this method will do handle some prerequisites before calling the _process_main()_ method. Just calling _process_main()_ method will give weird results.
 ***
 ### void start_debug_timer () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
-Give description
+This method starts the debug timer when the generator process has been started for the first time. It will reset once the generator has been resetted and [setup](#void-setup--virtual)() method has been called again.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_debug_timer () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
-Give description
+This method gets the total processing time of the generator when this method was called.
 ***
 ### void set_processing ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled )
-Give description
+This method updates the processing status, [_is_processing](#bool-_is_processing--false), of the generator. True will enable the processing of the generator, false otherwise.
 ***
 ### void reset_fail_safe ()
-Give description
+This method will reset the fail safe properties. The fail properties are [_debug_nuke_counter](#bool-_is_processing--false) and [_c_loop]()
+# TODO: GIVE THE FAIL SAFE LINKS
 ***
 ### void reset_gen ()
 Give description
