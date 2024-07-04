@@ -25,6 +25,7 @@ _ds_wfc_gen_ is the parent/base class for all the stage generator scripts that u
 | [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tiles_closed](#ds_tile-_tiles_closed) |  |
 | [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tiles_search_open](#ds_tile-_tiles_search_open) |  |
 | [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tiles_search_closed](#ds_tile-_tiles_search_closed) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_c_loop](#int-_c_loop--0) | 0 |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [_debug_time](#float-_debug_time--10) | 1.0 |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [_debug_total_time](#float-_debug_total_time--00) | 0.0 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_debug_nuke_counter](#int-_debug_nuke_counter--0) | 0 |
@@ -170,23 +171,24 @@ This method gets the total processing time of the generator when this method was
 This method updates the processing status, [_is_processing](#bool-_is_processing--false), of the generator. True will enable the processing of the generator, false otherwise.
 ***
 ### void reset_fail_safe ()
-This method will reset the fail safe properties. The fail properties are [_debug_nuke_counter](#bool-_is_processing--false) and [_c_loop]()
-# TODO: GIVE THE FAIL SAFE LINKS
+This method will reset the fail safe properties. The fail properties are [_c_loop](#int-_c_loop--0) and [_debug_nuke_counter](#bool-_is_processing--false)
 ***
 ### void reset_gen ()
-Give description
+This method ONLY resets the generator and calls the method [reset_fail_safe()](#void-reset_fail_safe-) as well. This reset is mainly used by the expand and continuous WFC generators. This makes sure that the generator can be reused again without compromising the current state of the grid.
 ***
 ### void reset ()
-Give description
+This method does a hard reset by resetting the grid and calls the methods [reset_gen()](#void-reset_gen-) and [reset_fail_safe()](#void-reset_fail_safe-) for resetting. This reset is mainly used for resetting everything and reusing the entire grid and generator again for WFC.
 ***
 ### void _process_grid ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_search )
-Give description
+This method processes the grid. It first searches for the first tile with the lowest entropy and starts processing it.
+
+if the [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_search_ is true then once a tile has been finished processing then it's unprocessed neighbouring tiles will be added to the [_tiles_open](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_open) array for processing.
 ***
 ### void _reprocess_tile ()
-Give description
+This method reprocesses an error tile. Basically if any tiles are found to break the rules then this method will fix it.
 ***
 ### void _add_failed_tiles ()
-Give description
+This method adds all the failed tiles back to the array [_tiles_open](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_open) to be processed again. It finds a failed tile by going through all the tiles in the grid and checking if the tile has a type value of -1. Tile type value of -1 means either that tile has failed or has NOT been processed.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules_temp_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type )
 Give description
