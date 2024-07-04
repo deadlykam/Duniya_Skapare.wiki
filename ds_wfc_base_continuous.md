@@ -10,29 +10,35 @@ _ds_wfc_base_continuous_ is the parent/base class for all the stage generator sc
 # Properties
 | Type | Name | Default Value |
 |:--:|:--:|:--:|
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_min](#int-_x_min---1) | -1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_max](#int-_x_max---1) | -1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y_min](#int-_y_min---1) | -1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y_max](#int-_y_max---1) | -1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_z_min](#int-_z_min---1) | -1 |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_add_first_tile](#bool-_is_add_first_tile--false) | false |
+
+# Methods
+|  |  |
+|:--:|:--:|
 
 # Property Descriptions
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _x_min = -1
-The minimum x coordinate value from which new grid and tiles will be generated.
+### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles_connect
+An array of newly created tiles that needs to be connected to the current grid and tiles in it. Basically these are tiles that needs to be processed by connecting them to the neighbouring tiles.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _x_max = -1
-The maximum x coordinate value from which new grid and tiles will be generated.
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tile_connect
+The tile to connect to the current grid and tiles in it.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _y_min = -1
-The minimum y coordinate value from which new grid and tiles will be generated.
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tile_searched
+The neighbouring tiles of the newly created tile. These neighbouring tiles are later connected to the newly created tile.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _y_max = -1
-The maximum y coordinate value from which new grid and tiles will be generated.
+
+# Method Descriptions
+### void add_tile_to_connect ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+This method adds a tile to be processed for connecting with other tiles.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _z_min = -1
-The minimum z coordinate value from which new grid and tiles will be generated.
+### void process_connect_tiles ()
+This method handles the newly added tile connection processing. Basically this is the method where the tiles are connected.
 ***
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_add_first_tile = false
-This flag checks if the first newly created tile has been added for processing.
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_x ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge )
+This method gets the x coordinate value from the given `tile` for the given `edge` parameter.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_y ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge )
+This method gets the y coordinate value from the given `tile` for the given `edge` parameter.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_z ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge )
+This method gets the z coordinate value from the given `tile` for the given `edge` parameter.
 ***
