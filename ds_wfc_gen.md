@@ -12,6 +12,7 @@ _ds_wfc_gen_ is the parent/base class for all the stage generator scripts that u
 |:--:|:--:|:--:|
 | DS_WFC_Data  | [_data](#ds_wfc_data-_data) |  |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_lock_tiles](#bool-_is_lock_tiles--true) | true |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_nuke_range](#int-_nuke_range--3) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_nuke_limit](#int-_nuke_limit---1) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_loop_limit](#int-_loop_limit---1) | -1 |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_debug](#bool-_is_debug--false) | false |
@@ -67,7 +68,7 @@ This flag determines if to lock the tiles once the WFC generator is done process
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _nuke_range = 3
 The range of the nuke process. Minimum value is 1.
 
-**Note:** See the [_nuke](#void-_nuke--ds_tile-tile-int-cur-int-counter-int-ignore_edge) method for further details.
+**Note:** See the [_nuke()](#void-_nuke--ds_tile-tile-int-cur-int-counter-int-ignore_edge) method for further details.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _nuke_limit = -1
 The number of nukes available for the current WFC generator. Once the limit threshold has been crossed the generator will stop processing and thus the generator will fail to create a stage. This is needed to make sure during the debug/testing phase that the generator does NOT run in an endless loop. This also acts as a fail safe for the generator. Once a good rule set is found then the _\_nuke_limit_ can be disabled which is optional. 
@@ -191,34 +192,60 @@ This method reprocesses an error tile. Basically if any tiles are found to break
 This method adds all the failed tiles back to the array [_tiles_open](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_open) to be processed again. It finds a failed tile by going through all the tiles in the grid and checking if the tile has a type value of -1. Tile type value of -1 means either that tile has failed or has NOT been processed.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules_temp_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type )
-This method gets the available rules for a tile but also sets one edge of the tile with a temp value. The reason for setting one edge value is because for the possiblity that that edge may have that type in future. This will help in reducing errors while making the stage.
+This method gets all the available rules for the given `tile` by searching through all the edges. The given `edge` will be the only edge that will have a temp value. The reason for setting one edge value is because for the possiblity that the `edge` may have that type in future. This will help in reducing errors while making the stage.
 
 The `tile` parameter's rules are found for all the edges. That is all the rules from all the edges.
+
+The `edge` parameter is the edge which will have a temp type which will be used to get all the edge rules for the `tile`. If an `edge` value is given that is NOT within 0 to 5 then the temp `edge` will be ignored.
+
+The `type` parameter is the temp type for the given `edge` of the give `tile` which will be used to get all the edge rules for the `tile`.
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
-Give description
+This method gets all the available rules for the given `tile` by searching through all the edges.
 ***
 ### void _process_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rules )
-Give description
+This method processes the given `tile`. It randomly selects a rule from the given `rules` array and checks if the rule fits the tile. If it fits then processing the tile is done if NOT then the currently selected rule is discarded and another randomly rule is select. If NO rules found for the tile then it will have a tile type of -1 which means the tile process has failed.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_found_type ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rot )
-Give description
+This method checks if the given `tile` with the given `type` and given rotation, `rot`, fits in the grid. If it does NOT fit then the tile will be rotated 90 degrees clockwise. The range of rotation is from 0 to 270. If NO rotation fits the given `tile` then it's type will be set as -1.
+
+When the method returns `true` it means the tile fits in the current state of the grid, `false` means otherwise.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_valid_combination ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_rot, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_tile_type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_tile_rot, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_index )
-Give description
+This method checks if the given tile combinations are valid which means it does NOT fall in the invalid combo rules.
+
+The `tile_rot` parameter is the rotation value of the given tile that needs to be checked.
+
+The `tile_type` parameter is the tile type of the given tile that needs to be checked.
+
+The `edge_tile_type` parameter is the tile type of the given neighbour that needs to be checked.
+
+The `edge_tile_rot` parameter is the rotation value of the given neighbour that needs to be checked.
+
+The `edge_index` parameter is the edge/neighbour of the given tile that needs to be checked.
+
+When the method returns `true` it means the combination is valide, `false` otherwise.
 ***
 ### void _nuke ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) cur, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) counter, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) ignore_edge)
-Give description
+This method nukes the tiles in the grid. This means that the nuked tiles are resetted back to default, unprocessed, value. This method uses recursion to find the tiles to nuke.
+
+This method is needed when the generator, _ds_wfc_gen_, can NOT fit a tile in the grid any longer. This then allows to free up the tiles in that failed area for the generator to work again in that area. This gives the generator the possibility to generate a different result in that area. The range of the nuke can be set by changing the [_nuke_range](#int-_nuke_range--3) property.
+
+The nuke process starts from the given `tile` parameter. The process also ignores tiles that that are fixed and the given `ignore_edge` neighbour of the given `tile`. The nuked process fans out like a star with 4 ends.
+
+A processed tile that has been nuked will be removed from the array [_tiles_closed](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_closed) and will be open for processing again.
 ***
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _find_nearest_none_processed_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
-Give description
+This method finds the nearest unprocessed tile to a processed tile from the given `tile`.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_tile_processed ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
-Give description
+Thie method checks if the give `tile` has been processed or NOT.
+
+When the method returns `true` it means the tile has been processed, `false` otherwise.
 ***
 ### void _total_successful_tiles ()
-Give description
+This method gets the total successful tiles. It gets the result by going through all the tiles in the grid. The tiles with type that are NOT -1 are counted as a successful tile
 ***
 ### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _convert_start_array ()
-Give description
+This method converts the array [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) [_start_tiles](#ds_tileinfo-_start_tiles) into array [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int).
 ***
