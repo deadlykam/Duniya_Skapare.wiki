@@ -74,3 +74,21 @@ Give description
 ***
 
 # Method Descriptions
+### void add_tile_to_process ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+Give description
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_opposite_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) size )
+Give description
+***
+### void process_main ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_search )
+Give description
+***
+### void start_debug_timer () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
+Give description
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_debug_timer () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
+Give description
+***
+### 
+Give description
+***
