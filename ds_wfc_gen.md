@@ -89,6 +89,54 @@ Give description
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_debug_timer () [const](## "This method has no side effects. It doesn't modify any of the instance's member variables.")
 Give description
 ***
-### 
+### void set_processing ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled )
+Give description
+***
+### void reset_fail_safe ()
+Give description
+***
+### void reset_gen ()
+Give description
+***
+### void reset ()
+Give description
+***
+### void _process_grid ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_search )
+Give description
+***
+### void _reprocess_tile ()
+Give description
+***
+### void _add_failed_tiles ()
+Give description
+***
+### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules_temp_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type )
+Give description
+***
+### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _get_rules ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+Give description
+***
+### void _process_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rules )
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_found_type ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rot )
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_valid_combination ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_rot, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_tile_type, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_tile_rot, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) edge_index )
+Give description
+***
+### void _nuke ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) cur, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) counter, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) ignore_edge)
+Give description
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _find_nearest_none_processed_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
+Give description
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_tile_processed ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+Give description
+***
+### void _total_successful_tiles ()
+Give description
+***
+### [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _convert_start_array ()
 Give description
 ***
