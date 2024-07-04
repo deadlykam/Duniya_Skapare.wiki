@@ -1,9 +1,7 @@
 **Inherits:** [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen)
 
-**Inherited By:**
-
 # Description
-_ds_wfc_gen_thread_ is the threaded class version of the script [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen). It too generates stages using Wave Function Collapse but by using thread.
+_ds_wfc_gen_thread_ is the threaded class version of the script [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen). It too generates stages using Wave Function Collapse but by using thread. This helps by NOT freezing the application when large stages are being generated.
 
 # Properties
 | Type | Name | Default Value |
