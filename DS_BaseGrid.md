@@ -33,5 +33,29 @@ An array that contains all the tiles for the grid.
 
 # Method Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_grid_size_x ()
-This method gets the x-axis size of the grid which is the `[_grid_x](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid#int-_grid_x--3)` property.
+This method gets the x-axis size of the grid which is the [_grid_x](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid#int-_grid_x--3) property.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_grid_size_y ()
+This method gets the y-axis size of the grid which is the [_grid_y](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid#int-_grid_y--3) property.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_grid_size_z ()
+This method gets the z-axis size of the grid which is the [_grid_z](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid#int-_grid_z--0) property.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_grid_size ()
+This method gets the total size of the grid.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tiles_size ()
+This method gets the size of [_tiles](#ds_tile-_tiles) array.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method gets the indexth tile, [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile).
+***
+### void add_tile( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+This method adds a tile to the [_tiles](#ds_tile-_tiles) array.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord_grid ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
+This method checks if the given `tile` exists in the given grid's tiles array and if it does exists then it will return the given `tile` otherwise it will return `null`.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+This method checks if the given `tile` exists in the current grid's [_tiles](#ds_tile-_tiles) array and if it does exists then it will return the given `tile` otherwise it will return `null`.
 ***
