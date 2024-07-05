@@ -33,5 +33,5 @@ An array that contains all the tiles for the grid.
 
 # Method Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_grid_size_x ()
-This method gets the x-axis size of the grid which is
+This method gets the x-axis size of the grid which is the `[_grid_x](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid#int-_grid_x--3)` property.
 ***
