@@ -12,8 +12,7 @@ _ds_wfc_gen_c_tile_thread_ is the threaded class version of the script [ds_wfc_g
 | Return Type | Name |
 |:--:|:--:|
 | void | [_thread_start_setup](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_start_setup-)() |
-| void | [_thread_start_add_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_start_add_tile--ds_tile-tile-)( 
-[DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| void | [_thread_start_add_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_start_add_tile--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
 | void | [_thread_stop](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_stop-)() |
 
 # Property Descriptions
