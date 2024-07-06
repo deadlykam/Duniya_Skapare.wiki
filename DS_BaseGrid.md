@@ -60,5 +60,17 @@ This method checks if the given `tile` exists in the given grid's tiles array an
 This method checks if the given `tile` exists in the current grid's [_tiles](#ds_tile-_tiles) array and if it does exists then it will return the given `tile` otherwise it will return `null`.
 ***
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
-This method searches for the coordinated tile in the give `grid` and returns it.
+This method searches for the `x`, `y` and `z` coordinated tile in the given `grid` and returns it.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord_x_y_z ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z )
+This method searches for the `x`, `y` and `z` coordinated tile in the [_tiles](#ds_tile-_tiles) array and returns it.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord_grid ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
+This method checks if the given `tile` exists in the given `grid`.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+This method checks if the given `tile` exists in the [_tiles](#ds_tile-_tiles) array.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid)
+This method checks if the given coordinates `x`, `y` and `z` exists in the given `grid`. `True` means the tile in the coordinate exists, `false` otherwise.
 ***
