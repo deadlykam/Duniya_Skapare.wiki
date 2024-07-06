@@ -59,3 +59,6 @@ This method checks if the given `tile` exists in the given grid's tiles array an
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
 This method checks if the given `tile` exists in the current grid's [_tiles](#ds_tile-_tiles) array and if it does exists then it will return the given `tile` otherwise it will return `null`.
 ***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
+This method searches for the coordinated tile in the give `grid` and returns it.
+***
