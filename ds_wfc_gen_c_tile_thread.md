@@ -4,13 +4,13 @@ _ds_wfc_gen_c_tile_thread_ is the threaded class version of the script [ds_wfc_g
 
 # Properties
 | Type | Name | Default Value |
-|:--:|:--:|:--:|
+|:---|:---|:---|
 | [Thread](https://docs.godotengine.org/en/stable/classes/class_thread.html) | [_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#thread-_thread) |  |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_stop_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#bool-_is_stop_thread--false) |  |
 
 # Methods
 | Return Type | Name |
-|:--:|:--:|
+|:---|:---|
 | void | [_thread_start_setup](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_start_setup-)() |
 | void | [_thread_start_add_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_start_add_tile--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
 | void | [_thread_stop](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread#void-_thread_stop-)() |
