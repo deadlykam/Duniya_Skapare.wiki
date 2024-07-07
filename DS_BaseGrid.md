@@ -74,3 +74,48 @@ This method checks if the given `tile` exists in the [_tiles](#ds_tile-_tiles) a
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid)
 This method checks if the given coordinates `x`, `y` and `z` exists in the given `grid`. `True` means the tile in the coordinate exists, `false` otherwise.
 ***
+### void setup () [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method sets up the grid.
+***
+### void reset () [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method resets the grid.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile () [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles) information are shown. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles) information are shown. It also highlights the `index` tile. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) [virtual](## "This method should typically be overridden by the user to have any effect.") [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles) information are shown. It also highlights all the given `tiles`. The first tile in the array `tiles` is highlighted green and the rest are blue. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile_rot () [virtual](## "This method should typically be overridden by the user to have any effect.") [virtual](## "This method should typically be overridden by the user to have any effect.") [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s rotation information are shown. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile_rot_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s rotation information are shown. It also highlights the `index` tile. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_tile_rot_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s rotation information are shown. It also highlights all the given `tiles`. The first tile in the array `tiles` is highlighted green and the rest are blue. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index () [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s index information are shown. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s index information are shown. It also highlights the `index` tile. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s index information are shown. It also highlights all the given `tiles`. The first tile in the array `tiles` is highlighted green and the rest are blue. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_coord () [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s coordinate information are shown. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_coord_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s coordinate information are shown. It also highlights the `index` tile. Use this for debugging.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_coord_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s coordinate information are shown. It also highlights all the given `tiles`. The first tile in the array `tiles` is highlighted green and the rest are blue. Use this for debugging.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_grid ()
+This method always returns `true` as the script is a grid script. This method is needed for duck typing check and SHOULD NOT be OVERRIDDEN!
+***
