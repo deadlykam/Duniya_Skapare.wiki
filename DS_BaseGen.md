@@ -10,7 +10,7 @@ _DS_BaseGen_ is the parent/base class for all the stage generator scripts in the
 
 # Properties
 | Type | Name | Default Value |
-| --- | --- | --- |
+|:---|:---|:---|
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_start_setup](#bool-_is_start_setup--true) | true |
 | [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | [_grid](#ds_basegrid-_grid) |  |
 | [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | [_start_tiles](#ds_tileinfo-_start_tiles)|  |
@@ -19,7 +19,7 @@ _DS_BaseGen_ is the parent/base class for all the stage generator scripts in the
 
 # Methods
 | Return Type | Name |
-| --- | --- |
+|:---|:---|
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_gen](#ds_basegrid-_grid)() |
 | [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid) | [get_grid](#ds_basegrid-get_grid-)() |
 | void | [set_grid](#void-set_grid-)() |
