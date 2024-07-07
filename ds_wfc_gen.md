@@ -9,7 +9,7 @@ _ds_wfc_gen_ is the parent/base class for all the stage generator scripts that u
 
 # Properties
 | Type | Name | Default Value |
-|:--:|:--:|:--:|
+|:---|:---|:---|
 | DS_WFC_Data  | [_data](#ds_wfc_data-_data) |  |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_lock_tiles](#bool-_is_lock_tiles--true) | true |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_nuke_range](#int-_nuke_range--3) | 3 |
@@ -34,7 +34,7 @@ _ds_wfc_gen_ is the parent/base class for all the stage generator scripts that u
 
 # Methods
 | Return Type | Name |
-|:--:|:--:|
+|:---|:---|
 | void | [add_tile_to_process](#void-add_tile_to_process--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_edge_opposite_index](#int-get_edge_opposite_index--int-index-int-size-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) size ) |
 | void | [process_main](#void-process_main--bool-is_search-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_search )
