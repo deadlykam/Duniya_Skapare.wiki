@@ -11,6 +11,7 @@ CLASS REFERENCE
 - - - [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread)
 - Grids
 - - [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid)
+- - [ds_grid_rect](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_grid_rect)
 - Tiles
 - - [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile)
 - - [DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo)
