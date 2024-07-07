@@ -10,10 +10,43 @@ _DS_BaseGrid_ is the parent/base class for all the stage grid scripts in the too
 # Properties
 | Type | Name | Default Value |
 |:--:|:--:|:--:|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_x](#int-_grid_x--3) | 3 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_y](#int-_grid_y--3) | 3 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_z](#int-_grid_z--0) | 0 |
+| [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tiles](#ds_tile-_tiles) |  |
 
 # Methods
 | Return Type | Name |
 |:--:|:--:|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_x](#int-get_grid_size_x-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_y](#int-get_grid_size_y-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_z](#int-get_grid_size_z-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size](#int-get_grid_size-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tiles_size](#int-get_tiles_size-)() |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_tile](#ds_tile-get_tile--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| void | [add_tile](#void-add_tile-ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_tile_coord_grid](#ds_tile-get_tile_coord_grid--ds_tile-tile-ds_tile-grid-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_tile_coord](#ds_tile-get_tile_coord-ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_tile_coord_x_y_z_grid](#ds_tile-get_tile_coord_x_y_z_grid--int-x-int-y-int-z-ds_tile-grid-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_tile_coord_x_y_z](#ds_tile-get_tile_coord_x_y_z--int-x-int-y-int-z-) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_tile_coord_grid](#bool-has_tile_coord_grid--ds_tile-tile-ds_tile-grid-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_tile_coord](#bool-has_tile_coord--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_tile_coord_x_y_z_grid](#bool-has_tile_coord_x_y_z_grid--int-x-int-y-int-z-ds_tile-grid)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid ) |
+| void | [setup](#void-setup--virtual)() |
+| void | [reset](#void-reset--virtual)() |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile](#string-show_grid_tile--virtual)() |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_index](#string-show_grid_tile_index--int-index--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_array](#string-show_grid_tile_array--int-tiles--virtual-virtual)( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_rot](#string-show_grid_tile_rot--virtual-virtual-virtual)() |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_rot_index](#string-show_grid_tile_rot_index--int-index--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_rot_array](#string-show_grid_tile_rot_array--int-tiles--virtual)( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_index](#string-show_grid_index--virtual)() |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_index_index](#string-show_grid_index_index--int-index--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_index_array](#string-show_grid_index_array--int-tiles-virtual)( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_coord](#string-show_grid_coord--virtual)() |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_coord_index](#string-show_grid_coord_index--int-index--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_coord_array](#string-show_grid_coord_array--int-tiles--virtual)([int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_grid](#bool-_is_grid-)() |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _grid_x = 3
@@ -50,7 +83,7 @@ This method gets the size of [_tiles](#ds_tile-_tiles) array.
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
 This method gets the indexth tile, [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile).
 ***
-### void add_tile( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+### void add_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
 This method adds a tile to the [_tiles](#ds_tile-_tiles) array.
 ***
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_tile_coord_grid ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
@@ -71,7 +104,7 @@ This method checks if the given `tile` exists in the given `grid`.
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
 This method checks if the given `tile` exists in the [_tiles](#ds_tile-_tiles) array.
 ***
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid)
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_tile_coord_x_y_z_grid ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid )
 This method checks if the given coordinates `x`, `y` and `z` exists in the given `grid`. `True` means the tile in the coordinate exists, `false` otherwise.
 ***
 ### void setup () [virtual](## "This method should typically be overridden by the user to have any effect.")
@@ -104,7 +137,7 @@ This method returns the grid in string format. The gird's [_tiles](#ds_tile-_til
 ### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) [virtual](## "This method should typically be overridden by the user to have any effect.")
 This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s index information are shown. It also highlights the `index` tile. Use this for debugging.
 ***
-### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles) [virtual](## "This method should typically be overridden by the user to have any effect.")
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_index_array ( [int[]](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tiles ) [virtual](## "This method should typically be overridden by the user to have any effect.")
 This method returns the grid in string format. The gird's [_tiles](#ds_tile-_tiles)'s index information are shown. It also highlights all the given `tiles`. The first tile in the array `tiles` is highlighted green and the rest are blue. Use this for debugging.
 ***
 ### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) show_grid_coord () [virtual](## "This method should typically be overridden by the user to have any effect.")
