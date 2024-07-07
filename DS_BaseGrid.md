@@ -9,7 +9,7 @@ _DS_BaseGrid_ is the parent/base class for all the stage grid scripts in the too
 
 # Properties
 | Type | Name | Default Value |
-|:--:|:--:|:--:|
+|:---|:---|:---|
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_x](#int-_grid_x--3) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_y](#int-_grid_y--3) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_z](#int-_grid_z--0) | 0 |
@@ -17,7 +17,7 @@ _DS_BaseGrid_ is the parent/base class for all the stage grid scripts in the too
 
 # Methods
 | Return Type | Name |
-|:--:|:--:|
+|:---|:---|
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_x](#int-get_grid_size_x-)() |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_y](#int-get_grid_size_y-)() |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_grid_size_z](#int-get_grid_size_z-)() |
