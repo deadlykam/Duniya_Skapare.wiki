@@ -9,7 +9,7 @@ _ds_wfc_gen_expand_ is a continuous Wave Function Collapse that expands the grid
 
 # Properties
 | Type | Name | Default Value |
-|:--:|:--:|:--:|
+|:---|:---|:---|
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_min](#int-_x_min---1) | -1 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x_max](#int-_x_max---1) | -1 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y_min](#int-_y_min---1) | -1 |
