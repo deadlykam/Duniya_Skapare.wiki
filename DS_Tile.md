@@ -71,3 +71,10 @@ The y coordinate value.
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _z = 0
 The z coordinate value.
 ***
+
+# Method Descriptions
+### void reset ()
+This method resets the necessary values required for the generator to work with certain data again.
+
+**Note:** For now [_is_fixed](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile#bool-_is_fixed--false) is NOT resetted when calling this method.
+***
