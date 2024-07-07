@@ -5,13 +5,13 @@ _ds_wfc_gen_thread_ is the threaded class version of the script [ds_wfc_gen](htt
 
 # Properties
 | Type | Name | Default Value |
-|:--:|:--:|:--:|
+|:---|:---|:---|
 | [Thread](https://docs.godotengine.org/en/stable/classes/class_thread.html) | [_thread](#thread-_thread) |  |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_stop_thread](#bool-_is_stop_thread--false)| false |
 
 # Methods
 | Return Type | Name |
-|:--:|:--:|
+|:---|:---|
 | void | [_thread_start](#void-_thread_start-)() |
 | void | [_thread_stop](#void-_thread_stop-)() |
 
