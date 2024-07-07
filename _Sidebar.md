@@ -15,3 +15,4 @@ CLASS REFERENCE
 - Tiles
 - - [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile)
 - - [DS_TileInfo](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo)
+- - [ds_tile_start](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_tile_start)
