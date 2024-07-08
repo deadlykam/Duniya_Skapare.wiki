@@ -38,6 +38,22 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 | void | [set_up](#void-set_up--ds_tile-up-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) up ) |
 | [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_up](#ds_tile-get_up-)() |
 | void | [set_north](#void-set_north--ds_tile-north-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) north ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_north](#ds_tile-get_north-)() |
+| void | [set_east](#void-set_east--ds_tile-east-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) east ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_east](#ds_tile-get_east-)() |
+| void | [set_bottom](#void-set_bottom--ds_tile-bottom-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) bottom ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_bottom](#ds_tile-get_bottom-)() |
+| void | [set_south](#void-set_south--ds_tile-south-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) south ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_south](#ds_tile-get_south-)() |
+| void | [set_west](#void-set_west--ds_tile-west-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) west ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_west](#ds_tile-get_west-)() |
+| [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) | [get_tile_rotation_quat](#quaternion-get_tile_rotation_quat-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_tile_rotation_radian](#float-get_tile_rotation_radian-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_tile_rotation_degree](#float-get_tile_rotation_degree-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_tile_rotation](#float-get_tile_rotation-)() |
+| void | [set_tile_rotation_value](#void-set_tile_rotation_value--int-rot_value-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rot_value ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_rotation_value](#int-get_tile_rotation_value-)() |
+|  | []()(  ) |
 |  | []()(  ) |
 |  | []()(  ) |
 |  | []()(  ) |
@@ -230,7 +246,7 @@ This method sets the rotation value [_rot_value](#int-_rot_value--0) with the gi
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_rotation_value ()
 This method gets the rotation value [_rot_value](#int-_rot_value--0) of the tile.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_rotational_edge_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) )
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_rotational_edge_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
 This method gets the correct linked/neighbour/edge tile's `index` after rotating the current tile.
 
 For example, when the tile is NOT rotated then the `NORTH` neighbour is in index `1`, `EAST` neighbour is in index `2`, `SOUTH` neighbour is in index `4` and `WEST` neighbour is in index `5`. After rotating the tile once that is rotating the tile `90` degrees then the `NORTH` neighbour has been shifted to the index `2`, `EAST` neighbour has been shifted to index `4`, `SOUTH` neighbour has been shifted to index `5` and `WEST` neighbour has been shifted to index `1`.
