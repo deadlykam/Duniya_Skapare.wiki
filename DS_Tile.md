@@ -29,7 +29,10 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed](#bool-is_fixed-)() |
 | void | [set_is_fixed_actual](#void-set_is_fixed_actual--bool-is_fix_actual-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix_actual ) |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed_actual](#bool-is_fixed_actual-)() |
-|
+| void | [set_tile_type]([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_type](#int-get_tile_type-)() |
+| void | [set_edge](#void-set_edge--ds_tile-tile-int-index-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| 
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _ROT_EDGE_SIZE = 4
@@ -140,7 +143,7 @@ When `index` is 5 then `WEST` linked/neighbour/edge tile will be set.
 
 **Note:** If the linked/neighbour/edge tile is null then a `Null Pointer` exception will be thrown.
 ***
-### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_edge ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index)
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_edge ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
 This method gets the `index` linked/neighbour/edge tile.
 
 When `index` is 0 then `UP` linked/neighbour/edge tile will be returned.
