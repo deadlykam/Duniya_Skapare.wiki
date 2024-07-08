@@ -24,7 +24,12 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 | Return Type | Name |
 |:---|:---|
 | void | [reset](#int-_x--0)() |
-| 
+| void | [reset_hard](#int-_x--0) |
+| void | [set_is_fixed](#void-set_is_fixed--bool-is_fix-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed](#bool-is_fixed-)() |
+| void | [set_is_fixed_actual](#void-set_is_fixed_actual--bool-is_fix_actual-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix_actual ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed_actual](#bool-is_fixed_actual-)() |
+|
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _ROT_EDGE_SIZE = 4
@@ -112,7 +117,7 @@ This method sets if the tils should be temporarily fixed or NOT, meaning if the 
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fixed_actual ()
 This method checks if the tile is temporarily fixed/locked or NOT. It checks the flag status of the property [_is_fixed_actual](#bool-_is_fixed_actual--false). `True` means the tile is temporarily locked, `false` otherwise.
 ***
-### void set_tile_type ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type)
+### void set_tile_type ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type )
 This method sets the tile type property [_tile_type](#int-_tile_type---1) to the given `tile_type` parameter.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_type ()
