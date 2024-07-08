@@ -32,7 +32,15 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 | void | [set_tile_type]([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type)() |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_type](#int-get_tile_type-)() |
 | void | [set_edge](#void-set_edge--ds_tile-tile-int-index-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
-| 
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_edge](#ds_tile-get_edge--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_rotational_edge](#ds_tile-get_rotational_edge--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_edge_size](#int-get_edge_size-)() |
+| void | [set_up](#void-set_up--ds_tile-up-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) up ) |
+| [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [get_up](#ds_tile-get_up-)() |
+| void | [set_north](#void-set_north--ds_tile-north-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) north ) |
+|  | []()(  ) |
+|  | []()(  ) |
+|  | []()(  ) |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _ROT_EDGE_SIZE = 4
