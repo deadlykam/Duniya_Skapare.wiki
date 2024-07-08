@@ -6,10 +6,25 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 # Properties
 | Type | Name | Defaul Value |
 |:---|:---|:---|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_ROT_EDGE_SIZE](#int-_rot_edge_size--4) | 4 |
+| [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) | [_QUAT_0](#quaternion-_quat_0) |  |
+| [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) | [_QUAT_90](#quaternion-_quat_90) |  |
+| [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) | [_QUAT_180](#quaternion-_quat_180) |  |
+| [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) | [_QUAT_270](#quaternion-_quat_270) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_tile_type](#int-_tile_type---1) | -1 |
+| [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_data_edges](#ds_tile-_data_edges) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_rot_value](#int-_rot_value--0) | 0 |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_fixed](#bool-_is_fixed--false) | false |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_fixed_actual](#bool-_is_fixed_actual--false) | false |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x](#int-_x--0) | 0 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y](#int-_y--0) | 0 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_z](#int-_z--0) | 0 |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [reset](#int-_x--0)() |
+| 
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _ROT_EDGE_SIZE = 4
@@ -78,7 +93,7 @@ This method resets the necessary values required for the generator to work with 
 
 **Note:** For now [_is_fixed](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile#bool-_is_fixed--false) is NOT resetted when calling this method.
 ***
-### void reset_hard()
+### void reset_hard ()
 This method does a hard reset which will reset all the values to its default state.
 
 **Note:** This method MUST NOT be called during the generator processing otherwise will give wrong results. Call this method ONLY if you want to disregard the given information/data for generating the stage world.
