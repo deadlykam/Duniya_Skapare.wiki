@@ -78,3 +78,116 @@ This method resets the necessary values required for the generator to work with 
 
 **Note:** For now [_is_fixed](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile#bool-_is_fixed--false) is NOT resetted when calling this method.
 ***
+### void reset_hard()
+This method does a hard reset which will reset all the values to its default state.
+
+**Note:** This method MUST NOT be called during the generator processing otherwise will give wrong results. Call this method ONLY if you want to disregard the given information/data for generating the stage world.
+***
+### void set_is_fixed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix )
+This method sets if the tile should be fixed or NOT, meaning if the tile should be locked. This will set both the [_is_fixed](#bool-_is_fixed--false) and [_is_fixed_actual](#bool-_is_fixed_actual--false) properties to the given parameter `is_fix`. When `is_fix` is `true` the tile will be fixed/locked permanently, `false` otherwise.
+
+**Note:** Make sure the tile type is set manually if the tile is fixed/locked otherwise the generator will NOT be able to set the tile type because the tile will be permanently locked/fixed.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fixed ()
+This method checks if the tile is permanently fixed or NOT. It checks the flag status of the property [_is_fixed](#bool-_is_fixed--false). `True` means the tile is permanently locked, `false` otherwise.
+***
+### void set_is_fixed_actual ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix_actual )
+This method sets if the tils should be temporarily fixed or NOT, meaning if the tilw should be temporarily locked. This will set [_is_fixed_actual](#bool-_is_fixed_actual--false) property to the given parameter `is_fix_actual`. When `is_fix_actual` is `true` the tile will be temporarily fixed/locked, `false` otherwise.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fixed_actual ()
+This method checks if the tile is temporarily fixed/locked or NOT. It checks the flag status of the property [_is_fixed_actual](#bool-_is_fixed_actual--false). `True` means the tile is temporarily locked, `false` otherwise.
+***
+### void set_tile_type ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) tile_type)
+This method sets the tile type property [_tile_type](#int-_tile_type---1) to the given `tile_type` parameter.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_type ()
+This method gets the [_tile_type](#int-_tile_type---1) value of the tile.
+***
+### void set_edge ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method sets the linked/neighbour tile `index` to the given `tile` parameter.
+
+When `index` is 0 then `UP` linked/neighbour/edge tile will be set.
+
+When `index` is 1 then `NORTH` linked/neighbour/edge tile will be set.
+
+When `index` is 2 then `EAST` linked/neighbour/edge tile will be set.
+
+When `index` is 3 then `BOTTOM` linked/neighbour/edge tile will be set.
+
+When `index` is 4 then `SOUTH` linked/neighbour/edge tile will be set.
+
+When `index` is 5 then `WEST` linked/neighbour/edge tile will be set.
+
+**Note:** If the linked/neighbour/edge tile is null then a `Null Pointer` exception will be thrown.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_edge ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index)
+This method gets the `index` linked/neighbour/edge tile.
+
+When `index` is 0 then `UP` linked/neighbour/edge tile will be returned.
+
+When `index` is 1 then `NORTH` linked/neighbour/edge tile will be returned.
+
+When `index` is 2 then `EAST` linked/neighbour/edge tile will be returned.
+
+When `index` is 3 then `BOTTOM` linked/neighbour/edge tile will be returned.
+
+When `index` is 4 then `SOUTH` linked/neighbour/edge tile will be returned.
+
+When `index` is 5 then `WEST` linked/neighbour/edge tile will be returned.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_rotational_edge ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method get the linked/neighbour/edge `index` tile after rotating the current tile. This is because after rotating the tile the `NORTH`, `EAST`, `SOUTH` and `WEST` neighbours edges' changes. This method then gets the actual edge tile.
+
+For example, when the tile is NOT rotated then the `NORTH` neighbour is in index `1`, `EAST` neighbour is in index `2`, `SOUTH` neighbour is in index `4` and `WEST` neighbour is in index `5`. After rotating the tile once that is rotating the tile `90` degrees then the `NORTH` neighbour has been shifted to the index `2`, `EAST` neighbour has been shifted to index `4`, `SOUTH` neighbour has been shifted to index `5` and `WEST` neighbour has been shifted to index `1`.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_edge_size ()
+This method gets the number of linked/neighbour/edge tiles that can be stored. At the moment the size is 6 because the edges available are `UP`, `NORTH`, `EAST`, `BOTTOM`, `SOUTH` and `WEST`.
+***
+### void set_up ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) up )
+This method sets the `UP` linked/neighbour/edge tile with the given `up` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_up ()
+This method returns the `UP` linked/neighbour/edge tile which is `_data_edges[0]`.
+***
+### void set_north ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) north )
+This method sets the `NORTH` linked/neighbour/edge tile with the given `north` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_north ()
+This method returns the `NORTH` linked/neighbour/edge tile which is `_data_edges[1]`.
+***
+### void set_east ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) east )
+This method sets the `EAST` linked/neighbour/edge tile with the given `east` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_east ()
+This method returns the `EAST` linked/neighbour/edge tile which is `_data_edges[2]`.
+***
+### void set_bottom ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) bottom )
+This method sets the `BOTTOM` linked/neighbour/edge tile with the given `bottom` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_bottom ()
+This method returns the `BOTTOM` linked/neighbour/edge tile which is `_data_edges[3]`.
+***
+### void set_south ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) south )
+This method sets the `SOUTH` linked/neighbour/edge tile with the given `south` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_south ()
+This method returns the `SOUTH` linked/neighbour/edge tile which is `_data_edges[4]`.
+***
+### void set_west ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) west )
+This method sets the `WEST` linked/neighbour/edge tile with the given `west` parameter.
+***
+### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) get_west ()
+This method returns the `WEST` linked/neighbour/edge tile which is `_data_edges[5]`.
+***
+### [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) get_tile_rotation_quat ()
+This method gets the [Quaternion](https://docs.godotengine.org/en/stable/classes/class_quaternion.html) rotation of the tile.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_tile_rotation_radian ()
+This method gets radian rotation of the tile.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_tile_rotation_degree ()
+This method gets the rotation degree of the tile.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_tile_rotation ()
+This method gets the rotation of the tile in degrees. Call this method for debugging ONLY.
+***
