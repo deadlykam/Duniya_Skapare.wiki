@@ -193,3 +193,32 @@ This method gets the rotation of the tile in degrees. Call this method for debug
 
 **Note:** Using this method for 3D model rotation will give weird results. Please call the recommended methods as mentioned.
 ***
+### void set_tile_rotation_value ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rot_value )
+This method sets the rotation value [_rot_value](#int-_rot_value--0) with the given `rot_value` parameter. The range of `rot_value` should be from 0 to [_ROT_EDGE_SIZE](#int-_rot_edge_size--4).
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_tile_rotation_value ()
+This method gets the rotation value [_rot_value](#int-_rot_value--0) of the tile.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_rotational_edge_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) )
+This method gets the correct linked/neighbour/edge tile's `index` after rotating the current tile.
+
+For example, when the tile is NOT rotated then the `NORTH` neighbour is in index `1`, `EAST` neighbour is in index `2`, `SOUTH` neighbour is in index `4` and `WEST` neighbour is in index `5`. After rotating the tile once that is rotating the tile `90` degrees then the `NORTH` neighbour has been shifted to the index `2`, `EAST` neighbour has been shifted to index `4`, `SOUTH` neighbour has been shifted to index `5` and `WEST` neighbour has been shifted to index `1`.
+***
+### void set_coord ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z )
+This method sets the coordinate of the tile with the given `x`, `y` and `z` value.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_x ()
+This method returns the [_x](#int-_x--0) coordinate of the tile.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_y ()
+This method returns the [_y](#int-_y--0) coordinate of the tile.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_z ()
+This method returns the [_z](#int-_z--0) coordinate of the tile.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_coord_match ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile )
+This method checks if the given `tile` coordinate matches with the current tile's coordinate. `True` means the tile matches, `false` otherwise.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_coord_match_x_y_z ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z )
+This method checks if the given coordinates `x`, `y` and `z` matches with the current tile's coordinate. `True` means the tile matches, `false` otherwise.
+***
