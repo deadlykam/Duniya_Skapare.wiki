@@ -189,5 +189,7 @@ This method gets radian rotation of the tile.
 This method gets the rotation degree of the tile.
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_tile_rotation ()
-This method gets the rotation of the tile in degrees. Call this method for debugging ONLY.
+This method gets the rotation of the tile in degrees. Call this method for debugging ONLY. It is recommended to call the [get_tile_rotation_quat()](#quaternion-get_tile_rotation_quat-) which is best for rotating tiles or [get_tile_rotation_radian()](#float-get_tile_rotation_radian-) and [get_tile_rotation_degree()](#float-get_tile_rotation_degree-) which are the second best option.
+
+**Note:** Using this method for 3D model rotation will give weird results. Please call the recommended methods as mentioned.
 ***
