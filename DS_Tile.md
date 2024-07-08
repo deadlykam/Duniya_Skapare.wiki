@@ -53,10 +53,13 @@ _DS_Tile_ is the base tile class for the tool/plugin Duniya Skapare. The _DS_Til
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_tile_rotation](#float-get_tile_rotation-)() |
 | void | [set_tile_rotation_value](#void-set_tile_rotation_value--int-rot_value-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) rot_value ) |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_tile_rotation_value](#int-get_tile_rotation_value-)() |
-|  | []()(  ) |
-|  | []()(  ) |
-|  | []()(  ) |
-|  | []()(  ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_rotational_edge_index](#int-get_rotational_edge_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| void | [set_coord](#void-set_coord--int-x-int-y-int-z-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_x](#int-get_x-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_y](#int-get_y-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_z](#int-get_z-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_coord_match](#bool-is_coord_match--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_coord_match_x_y_z](#bool-is_coord_match_x_y_z--int-x-int-y-int-z-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z ) |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _ROT_EDGE_SIZE = 4
