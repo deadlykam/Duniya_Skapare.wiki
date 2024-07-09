@@ -1,5 +1,6 @@
 TOOLS
 - [Wave Function Collapse Tool](https://github.com/deadlykam/Duniya_Skapare/wiki/Wave-Function-Collapse-Tool)
+
 CLASS REFERENCE
 - Generators
 - - [DS_BaseGen](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen)
