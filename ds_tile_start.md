@@ -8,10 +8,14 @@ _ds_tile_start_ is the parent/base class for storing an array of tile informatio
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | [_tiles](#ds_tileinfo-_tiles) |  |
+| [DS_BaseGen](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen) | [_generator](#ds_basegen-_generator) |  |
+| [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [_parent_search](#node-_parent_search) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| [DS_BaseGen](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen) | [_get_generator](#ds_basegen-_get_generator-)() |
 
 # Property Descriptions
 ### [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) _tiles
