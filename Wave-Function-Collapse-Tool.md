@@ -53,6 +53,7 @@ The task of the _Invalid Combos_ is to tell the WFC that certain combinations sh
 - **j.** _DESELECT_ - The _DESELECT_ button will only deselect the currently selected invalid combination rule. The button will ONLY be shown when an invalid combination rule has been selected.
 - **k.** _REMOVE_ - The _REMOVE_ button will remove the selected individual combination rule. The button will ONLY be shown when an invalid combination rule has been selected.
 #### Wave Function Collapse Scripts:
-In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, Continuous WFC and Expand WFC. I will explain them thoroughly below but please first read the [DS_BaseGen Documentation](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen). That will help to understand about the scripts a bit better.
+In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, Continuous WFC and Expand WFC. I will explain them thoroughly below but please first read the [DS_BaseGen Documentation](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen). That will help to understand about the scripts a bit better. Also every WFC script will have a threaded version as well and the script will have `_thread` post-fix to it. The threaded version scripts will run on a separate thread. Also it is recommended to use the threaded version as it will NOT freeze the application when large stages are made.
 
-first I will explain the base script _DS_BaseGen_ which is the parent of all the WFC scripts.
+##### 1. Simple Wave Function Collapse:
+This is the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) and the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). The Simple WFC just makes the stage world once using the rules that has been set.
