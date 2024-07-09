@@ -8,10 +8,23 @@ _DS_TileInfo_ is the parent/base class for holding fixed tile information which 
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_id](#int-_id---1) | -1 |
+| [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) | [_data](#ds_tileinfo-_data) |  |
+| [String[]](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_names](#string-_names) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_size](#int-_grid_size---1) | -1 |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_type_names](#string-_type_names--) | "" |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_grid_pos_names](#string-_type_names--) | "" |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [set_data](#void-set_data--ds_tileinfo-data-string-names-int-grid_size-int-id-)( [DS_TileInfo[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_TileInfo) data, [String[]](https://docs.godotengine.org/en/stable/classes/class_string.html) names, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) grid_size, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) id ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_rot_value](#int-get_rot_value-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed](#bool-is_fixed-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_type](#int-get_type-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_index](#int-get_index-)() |
+| void | [update_property_list](#int-get_index-)() |
+| void | [_update_all_property_list](#void-_update_all_property_list-)() |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _id = -1
