@@ -53,5 +53,5 @@ This method gets the unique index of the tile.
 This method updates the [_get_property_list()](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-get-property-list) method.
 ***
 ### void _update_all_property_list ()
-This method updates the [_get_property_list()](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-get-property-list) method for all the _DS_TileInfo_ in the property [_data]()
+This method updates the [_get_property_list()](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-get-property-list) method for all the _DS_TileInfo_ in the property [_data](#ds_tileinfo-_data).
 ***
