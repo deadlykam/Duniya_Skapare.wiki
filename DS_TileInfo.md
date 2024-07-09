@@ -13,7 +13,7 @@ _DS_TileInfo_ is the parent/base class for holding fixed tile information which 
 | [String[]](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_names](#string-_names) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_size](#int-_grid_size---1) | -1 |
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_type_names](#string-_type_names--) | "" |
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_grid_pos_names](#string-_type_names--) | "" |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [_grid_pos_names](#string-_grid_pos_names--) | "" |
 
 # Methods
 | Return Type | Name |
