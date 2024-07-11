@@ -57,11 +57,15 @@ In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, C
 
 ##### 1. Simple Wave Function Collapse:
 
-| ![Simple_WFC_Info_1.png](https://imgur.com/Nl9ykch.png) | 
-|:--:| 
-| *Fig 5: Simple WFC: wfc_thread_city Scene Example.* |
+| ![Simple_WFC_Animation](https://imgur.com/ut4uUWh.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
+|:--:|:--:|
+| *Fig 5a: Simple WFC: Animation* | *Fig 5b: Tile Sets* |
 
-This is the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) and the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). The Simple WFC just makes the stage world once using the [rules](#2-tile-rules) that has been set. By once I mean the purpose of the generator is to create a stage in one process using the provided grid. This is the basic type of WFC. Let's look at the _Fig 5_ to help understand how the Simple WFC generator works.
+| ![Simple_WFC_Info_1.png](https://imgur.com/Nl9ykch.png) |
+|:--:|
+| *Fig 5c: Simple WFC: wfc_thread_city Scene Example.* |
+
+This is the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) and the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). The Simple WFC just makes the stage world once using the [rules](#2-tile-rules) that has been set. By once I mean the purpose of the generator is to create a stage in one process using the provided grid. This is the basic type of WFC. Let's look at the _Fig 5c_ to help understand how the Simple WFC generator works.
 
 In _Fig 5_ we are using the _wfc_thread_city_ scene example to help us understand the Simple WFC. If you run the scene you will see a city being made.
 - **a.** _Simple WFC Script_ - This is the [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) that contains the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) or the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread) script. In this case it is the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). This is the script that generates the stage world and in our case it is the 3D city world.
@@ -73,3 +77,13 @@ In _Fig 5_ we are using the _wfc_thread_city_ scene example to help us understan
 - **g.** _[Loop Limit](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#int-_loop_limit---1)_ - The number of loops available for the generator. This gives control to the user in how the generator should be preccesed. When maximum number of loops have been reached then the generator will fail and stop processing. Also click the _[Loop Limit](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#int-_loop_limit---1)_ link to better understand it in details.
 - **h.** _[Debug Properties](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false)_ - Properties for showing debug information while debugging or testing. Click the _[Debug Properties](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false)_ link to better understand it in details.
 - **i.** _[Is Start Setup](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen#bool-_is_start_setup--true)_ - This flag checks if the generator should start the process during start up. If false then the generator needs to be called for starting the process. Click the _[Is Start Setup](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen#bool-_is_start_setup--true)_ link to better understand it in details.
+
+##### 2. Expand Wave Function Collapse:
+
+| ![Expand_WFC_Info_1.png](https://imgur.com/a9QRMYi.png) | 
+|:--:| 
+| *Fig 6: Expand WFC: wfc_continuous_expand_city Scene Example.* |
+
+This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using Simple WFC. After that it will expand the stage world using the current size of the grid.
+
+# TODO: Give visualizations and Reset the values in Godot
