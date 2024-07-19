@@ -7,13 +7,13 @@
 
 # Description
 Let me give a brief explanation of Wave Function Collapse. Wave Function Collapse or WFC is a constraint based algorithm that can be used to generate anything for example images, 2D stages, 3D stages etc. Basically that means the algorithm uses a set of rules to generate the desired result. In this tool we are going to use WFC to generate stages.
-## Wave Function Collapse Tool:
+# Wave Function Collapse Tool:
 | ![WFC_UI_1.png](https://imgur.com/fkUBzdn.png) | ![WFC_UI_2.png](https://imgur.com/ybsQrBB.png) | ![WFC_UI_3.png](https://imgur.com/z9fg8P7.png) |
 |:--:|:--:|:--:| 
 | *Fig 1a: Wave Function Collapse Tool: WFC Settings* | *Fig 1b: Wave Function Collapse Tool: Tile Rules* | *Fig 1c: Wave Function Collapse Tool: Invalid Combos* |
 
 After [installation](https://github.com/deadlykam/Duniya_Skapare/tree/features-a-readme_update?tab=readme-ov-file#installation) the Wave Function Collapse Tool can be opened by clicking the _AssetLib_ then clicking the _Plugins_ button. This will open up the plugin window. There just enable the **DS Wave Function Collapse** and this will open up Wave Function Collapse tool and dock it. The tool has 3 tabs which are _WFC Settings_, _Tile Rules_ and _Invalid Combos_. I will explain them all below.
-### 1. WFC Settings:
+## 1. WFC Settings:
 | ![WFC_UI_1.png](https://imgur.com/G8Z0SmK.png) | 
 |:--:| 
 | *Fig 2a: Wave Function Collapse Tool: WFC Settings* |
@@ -28,7 +28,7 @@ The purpose of the _WFC Settings_ tab is to set the number of tiles that is goin
 - **f.** _Load_ - The _Load_ button will pop up a new window that will allow you to load any WFC files. In the _Path_ field give the full WFC file location. You can get the full file location by selecting the WFC file in the _FileSystem_ and then pressing _ctrl + shift + c_. Once everythign is set then press the _Load_ button. The selected WFC file will be loaded.
 - **g.** _Reset_ - The _Reset_ button will reset the currently loaded WFC file to it's default state. This means there will be only 1 tile with a default name and all the rules and invalid combos will be removed. Be caution when pressing this button.
 - **h.** _Ok_ - This will update the _Number of Tiles_ value to the newly given value.
-### 2. Tile Rules:
+## 2. Tile Rules:
 | ![WFC_UI_2.png](https://imgur.com/crgM5DG.png) | ![WFC_UI_2.png](https://imgur.com/RsTGtAv.png) | ![WFC_UI_2.png](https://imgur.com/OJMflA3.png) |
 |:--:|:--:|:--:|
 | *Fig 3a: Wave Function Collapse Tool: Tile Rules* | *Fig 3b: Top Down View of Tile Model in Blender* | *Fig 3c: Top Down View of Tile Model in Godot* |
@@ -41,7 +41,7 @@ The purpose of the _Tile Rules_ tab is to set the rules for each tile. This will
 - **d.** _Edge_ - These are the edges of a tile. Each tile has 6 edges for now. Up, North, East, Bottom, South and West. Their index representations are 0, 1, 2, 3, 4 and 5 respectively. The Up and Bottom edges are still work in progress and will NOT work in the current version but later down the line hopefully I will get it done. You will also notice that each edge has a pre-fix coordinate direction. Up is +y direction in Godot, North is -z direction in Godot, East is +x direction in Godot, Bottom is -y direction in Godot, South is +z direction in Godot and West is -x direction in Godot. The reason for adding the direction representation of each edges is because then you will know which edge is in which side in Godot once importing from Blender or other 3D modeling software. If you see _Fig 3c_ then you will see that the North is on the -z direction, East is on the +x direction, South is on the +z direction and West is on the -x. So using these edge representations we can now know how the rules should be applied for the _Tile_. Also _Fig 3b_ shows how the edges are represented in Blender3D which is NOT same as Godot.
 - **e.** _Added Rule_ - The green highlighted tile in the list indicates that the rule has been added for an edge for the _Tile_.
 - **f.** _Removed Rule_ - The red highlighted tile in the list indicates that the rule has been removed for an edge for the _Tile_. By default newly added tiles will NOT have any rules added.
-### 3. Invalid Combos:
+## 3. Invalid Combos:
 | ![WFC_UI_1.png](https://imgur.com/skzVbWv.png) | 
 |:--:| 
 | *Fig 4a: Wave Function Collapse Tool: Invalid Combos* |
@@ -59,10 +59,10 @@ The task of the _Invalid Combos_ is to tell the WFC that certain combinations sh
 - **i.** _UPDATE_ - The _UPDATE_ button will update a selected invalid combination rule. The button will ONLY be shown when an invalid combination rule has been selected. When the _UPDATE_ button is clicked then another window will pop up which will allow you to update the invalid combination rule.
 - **j.** _DESELECT_ - The _DESELECT_ button will only deselect the currently selected invalid combination rule. The button will ONLY be shown when an invalid combination rule has been selected.
 - **k.** _REMOVE_ - The _REMOVE_ button will remove the selected individual combination rule. The button will ONLY be shown when an invalid combination rule has been selected.
-#### Wave Function Collapse Scripts:
+# Wave Function Collapse Scripts:
 In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, Continuous WFC and Expand WFC. I will explain them thoroughly below but please first read the [DS_BaseGen Documentation](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen). That will help to understand about the scripts a bit better. Also every WFC script will have a threaded version as well and the script will have `_thread` post-fix to it. The threaded version scripts will run on a separate thread. Also it is recommended to use the threaded version as it will NOT freeze the application when large stages are made.
 
-##### 1. Simple Wave Function Collapse:
+## 1. Simple Wave Function Collapse:
 
 | ![Simple_WFC_Animation](https://imgur.com/ut4uUWh.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
 |:--:|:--:|
@@ -85,7 +85,7 @@ In _Fig 5a_ we are using the _wfc_thread_city_ scene example to help us understa
 - **h.** _[Debug Properties](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false)_ - Properties for showing debug information while debugging or testing. Click the _[Debug Properties](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#bool-_is_debug--false)_ link to better understand it in details.
 - **i.** _[Is Start Setup](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen#bool-_is_start_setup--true)_ - This flag checks if the generator should start the process during start up. If false then the generator needs to be called for starting the process. Click the _[Is Start Setup](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGen#bool-_is_start_setup--true)_ link to better understand it in details.
 
-##### 2. Expand Wave Function Collapse:
+## 2. Expand Wave Function Collapse:
 
 | ![Expand_WFC_Animation](https://imgur.com/Nq0OSUA.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
 |:--:|:--:|
@@ -103,7 +103,7 @@ This feature is still work in progress as sometimes the generator can NOT give a
 
 Please see the explanation of _Fig 5c_ to understand _Fig 6c_. They have similar functionality.
 
-3. Continuous Tile Wave Function Collapse:
+## 3. Continuous Tile Wave Function Collapse:
 
 | ![Continuous_Tile_WFC_Animation](https://imgur.com/4VHxug0.gif) | ![Tiles](https://imgur.com/oxMiJAU.png) |
 |:--:|:--:|
