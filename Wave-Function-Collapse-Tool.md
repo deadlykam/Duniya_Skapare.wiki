@@ -70,11 +70,11 @@ In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, E
 
 | ![Simple_WFC_Animation](https://imgur.com/ut4uUWh.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
 |:--:|:--:|
-| *Fig 5a: Simple WFC: Animation* | *Fig 5b: Tile Sets* |
+| *Fig 5a: Simple WFC - Animation* | *Fig 5b: Tile Sets* |
 
 | ![Simple_WFC_Info_1.png](https://imgur.com/Nl9ykch.png) |
 |:--:|
-| *Fig 5c: Simple WFC: wfc_thread_city Scene Example.* |
+| *Fig 5c: Simple WFC - wfc_thread_city Scene Example.* |
 
 This is the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) and the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). The Simple WFC just makes the stage world once using the [rules](#2-tile-rules) that has been set. By once I mean the purpose of the generator is to create a stage in one process using the provided grid. This is the basic type of WFC. Let's look at the _Fig 5c_ to help understand how the Simple WFC generator works.
 
@@ -93,11 +93,11 @@ In _Fig 5a_ we are using the _wfc_thread_city_ scene example to help us understa
 
 | ![Expand_WFC_Animation](https://imgur.com/Nq0OSUA.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
 |:--:|:--:|
-| *Fig 6a: Expand WFC: Animation* | *Fig 6b: Tile Sets* |
+| *Fig 6a: Expand WFC - Animation* | *Fig 6b: Tile Sets* |
 
 | ![Expand_WFC_Info_1.png](https://imgur.com/a9QRMYi.png) | 
 |:--:| 
-| *Fig 6c: Expand WFC: wfc_continuous_expand_city Scene Example.* |
+| *Fig 6c: Expand WFC - wfc_continuous_expand_city Scene Example.* |
 
 This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using [Simple WFC](#1-simple-wave-function-collapse). After that it will expand the stage world using the current size of the grid. In _Fig 6a_ we are using the _wfc_continuous_expand_city_ scene example to show how the Expand WFC works.
 
@@ -111,11 +111,11 @@ Please see the explanation of _Fig 5c_ to understand _Fig 6c_. They have similar
 
 | ![Continuous_Tile_WFC_Animation](https://imgur.com/4VHxug0.gif) | ![Tiles](https://imgur.com/oxMiJAU.png) |
 |:--:|:--:|
-| *Fig 7a: Continuous Tile WFC: Animation* | *Fig 7b: Tile Sets* |
+| *Fig 7a: Continuous Tile WFC - Animation* | *Fig 7b: Tile Sets* |
 
 | ![Continuous_Tile_WFC_Info_1.png](https://imgur.com/etRUKJy.png) | 
 |:--:| 
-| *Fig 7c: Continuous Tile WFC: wfc_continuous_tile_city Scene Example.* |
+| *Fig 7c: Continuous Tile WFC - wfc_continuous_tile_city Scene Example.* |
 
 This is the [ds_wfc_gen_c_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile) and [ds_wfc_gen_c_tile_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread). The Continuous Tile WFC is a continuous WFC. The Continuous Tile WFC first generates the stage world using [Simple WFC](#1-simple-wave-function-collapse). After that it creates 1 new tile for the stage in any empty direction. In _Fig 7a_ we are using _wfc_continuous_tile_city_ scene example to show how the Continuous Tile WFC works.
 
