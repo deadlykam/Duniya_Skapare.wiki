@@ -88,10 +88,29 @@ In _Fig 5a_ we are using the _wfc_thread_city_ scene example to help us understa
 |:--:| 
 | *Fig 6c: Expand WFC: wfc_continuous_expand_city Scene Example.* |
 
-This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using Simple WFC. After that it will expand the stage world using the current size of the grid. In _Fig 6a_ we are using the _wfc_continuous_expand_city_ scene example to show how the Expand WFC works.
+This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using [Simple WFC](#1-simple-wave-function-collapse). After that it will expand the stage world using the current size of the grid. In _Fig 6a_ we are using the _wfc_continuous_expand_city_ scene example to show how the Expand WFC works.
 
-Basically what Exapnd WFC does is it first generates the stage using the Simple WFC. Then you can choose which side you want to expand. For now you can expand in the North, East, South and West directions. If you look at _Fig 6a_ you will see that the Expand WFC is making the stage world grow in the selected direction. As the world gets bigger the processing time for generating new tiles for the stage world will increase as well. If you run the example _wfc_continuous_expand_city_ scene you can then use the Up, Right, Down and Left arrow keys to expand the grid in the North, East, South and West direction respectively.
+Basically what Exapnd WFC does is it first generates the stage using the [Simple WFC](#1-simple-wave-function-collapse). Then you can choose which side you want to expand. For now you can expand in the North, East, South and West directions. If you look at _Fig 6a_ you will see that the Expand WFC is making the stage world grow in the selected direction. As the world gets bigger the processing time for generating new tiles for the stage world will increase as well. If you run the example _wfc_continuous_expand_city_ scene you can then use the Up, Right, Down and Left arrow keys to expand the grid in the North, East, South and West direction respectively.
 
 This feature is still work in progress as sometimes the generator can NOT give a type to a tile meaning a tile can NOT be generated. This usually happens when the starting grid is too small or the [rules](https://github.com/deadlykam/Duniya_Skapare/wiki/Wave-Function-Collapse-Tool#2-tile-rules) are not set up properly.
 
 Please see the explanation of _Fig 5c_ to understand _Fig 6c_. They have similar functionality.
+
+3. Continuous Tile Wave Function Collapse:
+
+| ![Continuous_Tile_WFC_Animation](https://imgur.com/4VHxug0.gif) | ![Tiles](https://imgur.com/oxMiJAU.png) |
+|:--:|:--:|
+| *Fig 7a: Continuous Tile WFC: Animation* | *Fig 7b: Tile Sets* |
+
+| ![Continuous_Tile_WFC_Info_1.png](https://imgur.com/etRUKJy.png) | 
+|:--:| 
+| *Fig 7c: Continuous Tile WFC: wfc_continuous_tile_city Scene Example.* |
+
+This is the [ds_wfc_gen_c_tile](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile) and [ds_wfc_gen_c_tile_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_c_tile_thread). The Continuous Tile WFC is a continuous WFC. The Continuous Tile WFC first generates the stage world using [Simple WFC](#1-simple-wave-function-collapse). After that it creates 1 new tile for the stage in any empty direction. In _Fig 7a_ we are using _wfc_continuous_tile_city_ scene example to show how the Continuous Tile WFC works.
+
+The Continuous Tile WFC first generates the world stage using the [Simple WFC](#1-simple-wave-function-collapse). Then you can choose from which tile you want to create a new tile. Basically you can create new tiles from the edge of the grid/stage. The generator will create one new tile and you can create/expand the grid/world as much as you want. If you look at _Fig 7a_ you will see how the Continuous Tile WFC is creating a new tile for the world.
+
+This feature is still work in progress as sometimes the generator can NOT give a type to a tile. This usually happens when there aren't much transitions amongst the tiles in the [rules](https://github.com/deadlykam/Duniya_Skapare/wiki/Wave-Function-Collapse-Tool#2-tile-rules).
+
+Please see the explanation of _Fig 5c_ to understand _a to i_ Fig7c.
+- **j.** _Ignore Height_ - This flag checks if a tile is allowed to be created beyond the limit of z-axis. If `true` then there will be NO limit in how high the tiles can be created. For now this feature will NOT work because height tile creation is still work in progress.
