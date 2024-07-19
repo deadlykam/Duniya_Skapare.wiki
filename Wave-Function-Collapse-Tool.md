@@ -67,7 +67,7 @@ In my tool/plugin there are three types of Wave Function Collapse. Simple WFC, C
 
 This is the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) and the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). The Simple WFC just makes the stage world once using the [rules](#2-tile-rules) that has been set. By once I mean the purpose of the generator is to create a stage in one process using the provided grid. This is the basic type of WFC. Let's look at the _Fig 5c_ to help understand how the Simple WFC generator works.
 
-In _Fig 5_ we are using the _wfc_thread_city_ scene example to help us understand the Simple WFC. If you run the scene you will see a city being made.
+In _Fig 5a_ we are using the _wfc_thread_city_ scene example to help us understand the Simple WFC. If you run the scene you will see a city being made.
 - **a.** _Simple WFC Script_ - This is the [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) that contains the [ds_wfc_gen](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen) or the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread) script. In this case it is the [ds_wfc_gen_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_thread). This is the script that generates the stage world and in our case it is the 3D city world.
 - **b.** _Grid_ - This is the grid that is used by the generator to create stages/world. In this case we are using [ds_grid_rect](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_grid_rect) as the grid for the generator. As of now you can ONLY set the _x_ and _y_ values of the grid which are length and width respectively. The _Grid_ object MUST be a child of the generator. The child does NOT need to be an immediate child but can be anywhere in the hierarchy and under the generator. Also click the [ds_grid_rect](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_grid_rect) link to better understand it in details.
 - **c.** _[Data](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_wfc_data-_data)_ - This is the field where the [rules](#2-tile-rules) must be set and will use the data to create a grid data of the stage. Also click the _[Data](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_wfc_data-_data)_ link to better understand it in details.
@@ -80,10 +80,18 @@ In _Fig 5_ we are using the _wfc_thread_city_ scene example to help us understan
 
 ##### 2. Expand Wave Function Collapse:
 
+| ![Expand_WFC_Animation](https://imgur.com/Nq0OSUA.gif) | ![Tiles](https://imgur.com/yMyUTXS.png) |
+|:--:|:--:|
+| *Fig 6a: Expand WFC: Animation* | *Fig 6b: Tile Sets* |
+
 | ![Expand_WFC_Info_1.png](https://imgur.com/a9QRMYi.png) | 
 |:--:| 
-| *Fig 6: Expand WFC: wfc_continuous_expand_city Scene Example.* |
+| *Fig 6c: Expand WFC: wfc_continuous_expand_city Scene Example.* |
 
-This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using Simple WFC. After that it will expand the stage world using the current size of the grid.
+This is the [ds_wfc_gen_expand](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand) and [ds_wfc_gen_expand_thread](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen_expand_thread). The Expand WFC is a continuous WFC. The Expand WFC first generates the stage world using Simple WFC. After that it will expand the stage world using the current size of the grid. In _Fig 6a_ we are using the _wfc_continuous_expand_city_ scene example to show how the Expand WFC works.
 
-# TODO: Give visualizations and Reset the values in Godot
+Basically what Exapnd WFC does is it first generates the stage using the Simple WFC. Then you can choose which side you want to expand. For now you can expand in the North, East, South and West directions. If you look at _Fig 6a_ you will see that the Expand WFC is making the stage world grow in the selected direction. As the world gets bigger the processing time for generating new tiles for the stage world will increase as well.
+
+This feature is still work in progress as sometimes the generator can NOT give a type to a tile. This usually happens when the starting grid is too small or the [rules](https://github.com/deadlykam/Duniya_Skapare/wiki/Wave-Function-Collapse-Tool#2-tile-rules) are not set up properly.
+
+Please see the explanation of _Fig 5c_ to understand _Fig 6c_. They have similar functionality.
