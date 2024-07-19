@@ -1,9 +1,13 @@
 # Table of Contents:
 - [Description](#description)
-  - [Wave Function Collapse Tool](#wave-function-collapse-tool)
-    - [WFC Settings](#1-wfc-settings)
-    - [Tile Rules](#2-tile-rules)
-    - [Invalid Combos](#3-invalid-combos)
+- [Wave Function Collapse Tool](#wave-function-collapse-tool)
+  - [WFC Settings](#1-wfc-settings)
+  - [Tile Rules](#2-tile-rules)
+  - [Invalid Combos](#3-invalid-combos)
+- [Wave Function Collapse Scripts](#wave-function-collapse-scripts)
+  - [Simple Wave Function Collapse](#1-simple-wave-function-collapse)
+  - [Expand Wave Function Collapse](#2-expand-wave-function-collapse)
+  - [Continuous Tile Wave Function Collapse](#3-continuous-tile-wave-function-collapse)
 
 # Description
 Let me give a brief explanation of Wave Function Collapse. Wave Function Collapse or WFC is a constraint based algorithm that can be used to generate anything for example images, 2D stages, 3D stages etc. Basically that means the algorithm uses a set of rules to generate the desired result. In this tool we are going to use WFC to generate stages.
