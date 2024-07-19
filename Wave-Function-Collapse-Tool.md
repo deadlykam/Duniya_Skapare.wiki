@@ -112,5 +112,5 @@ The Continuous Tile WFC first generates the world stage using the [Simple WFC](#
 
 This feature is still work in progress as sometimes the generator can NOT give a type to a tile. This usually happens when there aren't much transitions amongst the tiles in the [rules](https://github.com/deadlykam/Duniya_Skapare/wiki/Wave-Function-Collapse-Tool#2-tile-rules).
 
-Please see the explanation of _Fig 5c_ to understand _a to i_ Fig7c.
+Please see the explanation of _Fig 5c_ to understand _a to i_ in _Fig7c_.
 - **j.** _Ignore Height_ - This flag checks if a tile is allowed to be created beyond the limit of z-axis. If `true` then there will be NO limit in how high the tiles can be created. For now this feature will NOT work because height tile creation is still work in progress.
