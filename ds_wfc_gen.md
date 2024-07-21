@@ -231,9 +231,13 @@ This method nukes the tiles in the grid. This means that the nuked tiles are res
 
 This method is needed when the generator, _ds_wfc_gen_, can NOT fit a tile in the grid any longer. This then allows to free up the tiles in that failed area for the generator to work again in that area. This gives the generator the possibility to generate a different result in that area. The range of the nuke can be set by changing the [_nuke_range](#int-_nuke_range--3) property.
 
-The nuke process starts from the given `tile` parameter. The process also ignores tiles that that are fixed and the given `ignore_edge` neighbour of the given `tile`. The nuked process fans out like a star with 4 ends.
+The nuke process starts from the given `tile` parameter. The process also ignores tiles that that are fixed and the given `ignore_edge` neighbour of the given `tile`. The nuked process fans out like a star with 4 ends, see the _Fig 1_ below to get an idea how the shape of the nuked process looks like.
 
 A processed tile that has been nuked will be removed from the array [_tiles_closed](https://github.com/deadlykam/Duniya_Skapare/wiki/ds_wfc_gen#ds_tile-_tiles_closed) and will be open for processing again.
+
+| ![Nuke_Shape](https://imgur.com/wjCltF5.png) |
+|:--:|
+| *Fig 1: Nuked Process Shape* |
 ***
 ### [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _find_nearest_none_processed_tile ( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile)
 This method finds the nearest unprocessed tile to a processed tile from the given `tile`.
