@@ -8,6 +8,7 @@
   - [Simple Wave Function Collapse](#1-simple-wave-function-collapse)
   - [Expand Wave Function Collapse](#2-expand-wave-function-collapse)
   - [Continuous Tile Wave Function Collapse](#3-continuous-tile-wave-function-collapse)
+- [Tutorials](#tutorials)
 
 # Description
 Let me give a brief explanation of Wave Function Collapse. Wave Function Collapse or WFC is a constraint based algorithm that can be used to generate anything for example images, 2D stages, 3D stages etc. Basically that means the algorithm uses a set of rules to generate the desired result. In this tool we are going to use WFC to generate stages.
@@ -125,3 +126,6 @@ This feature is still work in progress as sometimes the generator can NOT give a
 
 Please see the explanation of _Fig 5c_ to understand _a to i_ in _Fig7c_.
 - **j.** _Ignore Height_ - This flag checks if a tile is allowed to be created beyond the limit of z-axis. If `true` then there will be NO limit in how high the tiles can be created. For now this feature will NOT work because height tile creation is still work in progress.
+
+## Tutorials:
+1. [Tutorial Duniya Skapare - Wave Function Collapse](https://github.com/deadlykam/Tutorial_Duniya_Skapare)
