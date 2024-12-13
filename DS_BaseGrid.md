@@ -5,7 +5,7 @@
 Base class for all the stage grid objects.
 
 # Description
-_DS_BaseGrid_ is the parent/base class for all the stage grid scripts in the tool/plugin Duniya Skapare. This script has been designed in a way that every current or new stage grid shape or algorithm scripts will need to extend from _DS_BaseGrid_. That way it will be easier to keep the grid types organized and having common parent. This will also help in making sure that the grid scripts can be just dragged and dropped into other scripts that will use the grid script and it will work no matter the different grid script, [SOLID principles](https://en.wikipedia.org/wiki/SOLID). Well that is the idea for now.
+[DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/blob/3fda8c49388cca5f36c2fae4244e5355a947939c/addons/kamran_wali/duniya_skapare/scripts/grids/ds_base_grid.gd) is the parent/base class for all the stage grid scripts in the tool/plugin Duniya Skapare. This script has been designed in a way that every current or new stage grid shape or algorithm scripts will need to extend from _DS_BaseGrid_. That way it will be easier to keep the grid types organized and having common parent. This will also help in making sure that the grid scripts can be just dragged and dropped into other scripts that will use the grid script and it will work no matter the different grid script, [SOLID principles](https://en.wikipedia.org/wiki/SOLID). Well that is the idea for now.
 
 # Properties
 | Type | Name | Default Value |
@@ -33,6 +33,7 @@ _DS_BaseGrid_ is the parent/base class for all the stage grid scripts in the too
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_tile_coord](#bool-has_tile_coord--ds_tile-tile-)( [DS_Tile](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) tile ) |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_tile_coord_x_y_z_grid](#bool-has_tile_coord_x_y_z_grid--int-x-int-y-int-z-ds_tile-grid)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z, [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) grid ) |
 | void | [setup](#void-setup--virtual)() |
+| void | [set_custom_coords](#void-set_custom_coords--int-x-int-y-int-z--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z ) |
 | void | [reset](#void-reset--virtual)() |
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile](#string-show_grid_tile--virtual)() |
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [show_grid_tile_index](#string-show_grid_tile_index--int-index--virtual)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
@@ -109,6 +110,10 @@ This method checks if the given coordinates `x`, `y` and `z` exists in the given
 ***
 ### void setup () [virtual](## "This method should typically be overridden by the user to have any effect.")
 This method sets up the grid.
+***
+### void set_custom_coords ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) x, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) y, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) z ) [virtual](## "This method should typically be overridden by the user to have any effect.")
+This method sets the custom co-ordinates for the tiles from which the tiles' co-ordinates will start. Default is 0.
+Example: If -1 is given for x axis and the grid size is 3X3 then the co-ordinates for x will be -1, 0 and 1.
 ***
 ### void reset () [virtual](## "This method should typically be overridden by the user to have any effect.")
 This method resets the grid.
