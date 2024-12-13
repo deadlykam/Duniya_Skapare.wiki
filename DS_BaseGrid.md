@@ -13,6 +13,7 @@ Base class for all the stage grid objects.
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_x](#int-_grid_x--3) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_y](#int-_grid_y--3) | 3 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_grid_z](#int-_grid_z--0) | 0 |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_start_setup](#bool-_is_start_setup--true) | true |
 | [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) | [_tiles](#ds_tile-_tiles) |  |
 
 # Methods
@@ -60,6 +61,11 @@ The maximum length in the y coordinate. Minimum value of `_grid_y` is `1`. Start
 The maximum length in the z coordinate. Minimum value of `_grid_z` is `0`. Starting z coordinate value is `0`.
 
 **Note:** The `_grid_z` is permanently set to `0` because at the moment `_grid_z` higher than `0` seems to cause problem in some algorithms. Once issues have been fixed `_grid_z` will be enabled again for the user to be set.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_start_setup = true
+This flag checks if the grid should be setup when the application starts. True means the grid will be setup automatically when the application starts. False means the grid will NOT be setup automatically.
+
+**Note:** If the flag is disabled, meaning automatic setup is disabled, then you MUST call the method [setup()](#void-setup--virtual) manually through other scripts. If the [setup()](#void-setup--virtual) is NOT called then a null error will be thrown.
 ***
 ### [DS_Tile[]](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_Tile) _tiles
 An array that contains all the tiles for the grid.
