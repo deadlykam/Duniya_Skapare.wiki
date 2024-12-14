@@ -19,12 +19,15 @@ Base class for all the tile objects.
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_x](#int-_x--0) | 0 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_y](#int-_y--0) | 0 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_z](#int-_z--0) | 0 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index](#int-_index---1) | -1 |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
 | void | [reset](#int-_x--0)() |
 | void | [reset_hard](#int-_x--0) |
+| void | [set_index](#void-set_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_index](#int-get_index-)() |
 | void | [set_is_fixed](#void-set_is_fixed--bool-is_fix-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix ) |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_fixed](#bool-is_fixed-)() |
 | void | [set_is_fixed_actual](#void-set_is_fixed_actual--bool-is_fix_actual-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix_actual ) |
@@ -121,6 +124,9 @@ The y coordinate value.
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _z = 0
 The z coordinate value.
 ***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _index = -1
+This is the index of the tile. The index is set by [DS_BaseGrid](https://github.com/deadlykam/Duniya_Skapare/wiki/DS_BaseGrid). It is recommended NOT to set the index of the tile by the user.
+***
 
 # Method Descriptions
 ### void reset ()
@@ -132,6 +138,12 @@ This method resets the necessary values required for the generator to work with 
 This method does a hard reset which will reset all the values to its default state.
 
 **Note:** This method MUST NOT be called during the generator processing otherwise will give wrong results. Call this method ONLY if you want to disregard the given information/data for generating the stage world.
+***
+### void set_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method sets the index of the tile. It is recommended NOT to set the index of the tile manually or by the user.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_index ()
+This method returns the index of the tile.
 ***
 ### void set_is_fixed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_fix )
 This method sets if the tile should be fixed or NOT, meaning if the tile should be locked. This will set both the [_is_fixed](#bool-_is_fixed--false) and [_is_fixed_actual](#bool-_is_fixed_actual--false) properties to the given parameter `is_fix`. When `is_fix` is `true` the tile will be fixed/locked permanently, `false` otherwise.
